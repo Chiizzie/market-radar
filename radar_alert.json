@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "kind": "scan_update",
-  "generated_at": "2026-12-03T22:22:01.959578+00:00",
+  "generated_at": "2026-12-03T22:36:10.582650+00:00",
   "potential_signals": [
     {
       "ticker": "SNOW",
@@ -36,7 +36,7 @@
         "published_at": "2026-12-03T20:06:33+00:00",
         "id": "4b0942a1ed643fee0b92",
         "type": "partnership",
-        "age_hours": 2.24,
+        "age_hours": 2.48,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -55,7 +55,7 @@
             "published_at": "2026-12-03T20:06:33+00:00",
             "id": "4b0942a1ed643fee0b92",
             "type": "partnership",
-            "age_hours": 2.24,
+            "age_hours": 2.48,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -73,7 +73,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -91,7 +91,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -185,7 +185,7 @@
         "published_at": "2026-12-03T19:21:00+00:00",
         "id": "2e39fc73bfebbad88c88",
         "type": "financing",
-        "age_hours": 3.0,
+        "age_hours": 3.23,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -204,7 +204,7 @@
             "published_at": "2026-12-03T19:21:00+00:00",
             "id": "2e39fc73bfebbad88c88",
             "type": "financing",
-            "age_hours": 3.0,
+            "age_hours": 3.23,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -222,7 +222,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -240,7 +240,156 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "CFD",
+          "short": false
+        },
+        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "CATALYST WATCH",
+        "reasons": [
+          "News lead for research; event timing and entry require verification.",
+          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+          "US regular market session is closed.",
+          "Price data is stale or future-dated.",
+          "Regular-session chart checks wait for the market to open.",
+          "Recent article publication does not establish when the underlying event occurred."
+        ],
+        "plan": null,
+        "missing_fields": [
+          "entry",
+          "support",
+          "resistance_1",
+          "resistance_2",
+          "momentum_pct",
+          "extension_pct"
+        ],
+        "route": "CATALYST_LED",
+        "assessments": [
+          {
+            "status": "NOT_EVALUATED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "US regular market session is closed.",
+              "Price data is stale or future-dated.",
+              "Regular-session chart checks wait for the market to open.",
+              "Recent article publication does not establish when the underlying event occurred."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "entry",
+              "support",
+              "resistance_1",
+              "resistance_2",
+              "momentum_pct",
+              "extension_pct"
+            ],
+            "route": "CATALYST_LED"
+          }
+        ],
+        "trade_assessment_status": "NOT_EVALUATED",
+        "research_only": true
+      }
+    },
+    {
+      "ticker": "CM",
+      "name": "Canadian Imperial Bank of Commerce",
+      "asset_type": "stock",
+      "price": 108.89,
+      "currency": "USD",
+      "eur_per_unit": null,
+      "change": 3.41913,
+      "volume": 1219883.0,
+      "dollar_volume": 132833059.87,
+      "session": "CLOSED",
+      "observed_at": "2026-12-03T21:00:02+00:00",
+      "source": "Yahoo broad exchange snapshot",
+      "discovery_route": "catalyst_first",
+      "selection_evidence": {
+        "fresh_publication": true,
+        "adverse": false,
+        "broker_status": "LISTED_API",
+        "snapshot_score": 15.31,
+        "relative_volume_available": true,
+        "snapshot_change_pct": 0.022964221742527435,
+        "acceleration_status": "OBSERVED_BETWEEN_SNAPSHOTS"
+      },
+      "selection_lane": "PRIORITY",
+      "history_status": "NOT_REQUESTED",
+      "data_issue": "Regular-session chart checks wait for the market to open.",
+      "catalyst": {
+        "title": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW9lTW4yUG1zX212c21kQnFueEFrQTVrRkNoS1R0VTZEZ0hLTVNCRzNESlRTMk9OSmt5WDBNWTQ4LVlFT2Etc2c0eXl4T2VsdFdVNGFyWmo3dmpfWWhQSzlxbVVvWEFYa2JWOTJxaGQxNFFVVmNFQUJaekR4bnNNUGlvZWFwZmo1aFl4RVlaWGt5QnhlZVlndF9mUHFQS3QxOGxybGFxT0RHWXJ2cFhobzNkbnZwZw?oc=5",
+        "source": "Nasdaq",
+        "published_at": "2026-12-03T17:18:00+00:00",
+        "id": "6f98d43d570eb6d01a50",
+        "type": "earnings",
+        "age_hours": 5.28,
+        "confidence": "headline_evidence",
+        "adverse": false,
+        "event_at": null,
+        "event_date_source": null,
+        "event_date_precision": null,
+        "event_time_status": "UNVERIFIED",
+        "freshness": "EVENT DATE UNVERIFIED",
+        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
+        "summary": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+        "eligible_for_points": false,
+        "headlines": [
+          {
+            "title": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW9lTW4yUG1zX212c21kQnFueEFrQTVrRkNoS1R0VTZEZ0hLTVNCRzNESlRTMk9OSmt5WDBNWTQ4LVlFT2Etc2c0eXl4T2VsdFdVNGFyWmo3dmpfWWhQSzlxbVVvWEFYa2JWOTJxaGQxNFFVVmNFQUJaekR4bnNNUGlvZWFwZmo1aFl4RVlaWGt5QnhlZVlndF9mUHFQS3QxOGxybGFxT0RHWXJ2cFhobzNkbnZwZw?oc=5",
+            "source": "Nasdaq",
+            "published_at": "2026-12-03T17:18:00+00:00",
+            "id": "6f98d43d570eb6d01a50",
+            "type": "earnings",
+            "age_hours": 5.28,
+            "confidence": "headline_evidence",
+            "adverse": false,
+            "event_at": null,
+            "event_date_source": null,
+            "event_date_precision": null,
+            "event_time_status": "UNVERIFIED",
+            "freshness": "EVENT DATE UNVERIFIED",
+            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
+          }
+        ],
+        "verification": "Headline and asset identity matched; read source before trading.",
+        "retrieval_status": "OK",
+        "discovery_route": "broad_event_news"
+      },
+      "broker_availability": {
+        "broker": "Trading 212 Invest",
+        "status": "LISTED_API",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
+        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "INVEST"
+        },
+        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
+        "broker_instrument_id": "CM_US_EQ",
+        "isin": "CA1360691010",
+        "dealer_exclusions": [],
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "short_broker_availability": {
+        "broker": "Trading 212 CFD",
+        "status": "UNVERIFIED",
+        "source": "https://www.trading212.com/trading-instruments/cfd",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -334,7 +483,7 @@
         "published_at": "2026-12-03T19:19:00+00:00",
         "id": "646ed9821abc9d9465c5",
         "type": "merger",
-        "age_hours": 3.03,
+        "age_hours": 3.27,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -353,7 +502,7 @@
             "published_at": "2026-12-03T19:19:00+00:00",
             "id": "646ed9821abc9d9465c5",
             "type": "merger",
-            "age_hours": 3.03,
+            "age_hours": 3.27,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -371,7 +520,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -389,7 +538,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -451,24 +600,24 @@
       }
     },
     {
-      "ticker": "BSX",
-      "name": "Boston Scientific",
+      "ticker": "T",
+      "name": "AT&T",
       "asset_type": "stock",
-      "price": 44.1,
+      "price": 22.89,
       "currency": "USD",
       "eur_per_unit": null,
-      "change": 0.0226771,
-      "volume": 14335209.0,
-      "dollar_volume": 632182716.9,
+      "change": -0.694143,
+      "volume": 39321744.0,
+      "dollar_volume": 900074720.16,
       "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:02+00:00",
+      "observed_at": "2026-12-03T21:01:32+00:00",
       "source": "Yahoo broad exchange snapshot",
       "discovery_route": "catalyst_first",
       "selection_evidence": {
         "fresh_publication": true,
         "adverse": false,
         "broker_status": "LISTED_API",
-        "snapshot_score": 12.119,
+        "snapshot_score": 13.114,
         "relative_volume_available": true,
         "snapshot_change_pct": null,
         "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
@@ -477,13 +626,13 @@
       "history_status": "NOT_REQUESTED",
       "data_issue": "Regular-session chart checks wait for the market to open.",
       "catalyst": {
-        "title": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2ZXOEZYM1BPNWVULWVLNVdiUVp3RVNrNVNsNG94eHpQY1dOUVVVcHBPSUp0VG0zSktPOFNZaEhLRFJXNjhkMHkwcUptbnlVWFhkSGU4dmlBU0g5cl9RTjJnWjhhMzdVLTM4UnhXVHd3WEZnTUhSQkU4cVJSQkFJdjZVZE9aa2Qxc1hhZUZpaUZMd0pXSmZsSml6cFMzN21YUURpTHZUVXhYNnVPM1lCRDdiTW5IOFZGaXE1MDZBWnpYQld6cjFKUzh6LV9UTFhUQUtONEJkX1N6UQ?oc=5",
-        "source": "Benzinga",
-        "published_at": "2026-12-03T17:04:38+00:00",
-        "id": "dba728420da36a5d2978",
-        "type": "regulatory",
-        "age_hours": 5.27,
+        "title": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDRuUlJicWdpZXlTWFFlc3ZWakdCdG5wc3ZESVA4Yk9YZkE1Z25Qc3hLQm1tNWg4NU1NRFVnb2hRU0U4UlhSeTk5cVRqRXpiUmNEa0UxVXpJMmNOc3l0WlpYaWlDWXlvMmRaUmZRVERSQnlZR3p0SlBlT3FGRDc4cW9UUG10bWQ4aUZKLW5YODNyaDk2Y1VieDliRFVwNE5pZHFHWDFyV193TXZHWUdrRVZWWEI?oc=5",
+        "source": "Kalkine Media",
+        "published_at": "2026-12-03T22:03:00+00:00",
+        "id": "e340880009b81be65399",
+        "type": "partnership",
+        "age_hours": 0.53,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -492,17 +641,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
+        "summary": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2ZXOEZYM1BPNWVULWVLNVdiUVp3RVNrNVNsNG94eHpQY1dOUVVVcHBPSUp0VG0zSktPOFNZaEhLRFJXNjhkMHkwcUptbnlVWFhkSGU4dmlBU0g5cl9RTjJnWjhhMzdVLTM4UnhXVHd3WEZnTUhSQkU4cVJSQkFJdjZVZE9aa2Qxc1hhZUZpaUZMd0pXSmZsSml6cFMzN21YUURpTHZUVXhYNnVPM1lCRDdiTW5IOFZGaXE1MDZBWnpYQld6cjFKUzh6LV9UTFhUQUtONEJkX1N6UQ?oc=5",
-            "source": "Benzinga",
-            "published_at": "2026-12-03T17:04:38+00:00",
-            "id": "dba728420da36a5d2978",
-            "type": "regulatory",
-            "age_hours": 5.27,
+            "title": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDRuUlJicWdpZXlTWFFlc3ZWakdCdG5wc3ZESVA4Yk9YZkE1Z25Qc3hLQm1tNWg4NU1NRFVnb2hRU0U4UlhSeTk5cVRqRXpiUmNEa0UxVXpJMmNOc3l0WlpYaWlDWXlvMmRaUmZRVERSQnlZR3p0SlBlT3FGRDc4cW9UUG10bWQ4aUZKLW5YODNyaDk2Y1VieDliRFVwNE5pZHFHWDFyV193TXZHWUdrRVZWWEI?oc=5",
+            "source": "Kalkine Media",
+            "published_at": "2026-12-03T22:03:00+00:00",
+            "id": "e340880009b81be65399",
+            "type": "partnership",
+            "age_hours": 0.53,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -520,7 +669,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -529,8 +678,8 @@
           "product": "INVEST"
         },
         "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "BSX_US_EQ",
-        "isin": "US1011371077",
+        "broker_instrument_id": "T_US_EQ",
+        "isin": "US00206R1023",
         "dealer_exclusions": [],
         "reason": "Asset identity matched the official broker instrument catalogue."
       },
@@ -538,7 +687,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -632,7 +781,7 @@
         "published_at": "2026-12-03T12:33:41+00:00",
         "id": "d1124660722e1504b4b6",
         "type": "regulatory",
-        "age_hours": 9.79,
+        "age_hours": 10.02,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -651,7 +800,7 @@
             "published_at": "2026-12-03T12:33:41+00:00",
             "id": "d1124660722e1504b4b6",
             "type": "regulatory",
-            "age_hours": 9.79,
+            "age_hours": 10.02,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -669,7 +818,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -687,7 +836,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -781,7 +930,7 @@
         "published_at": "2026-12-03T15:21:00+00:00",
         "id": "29ee72ce870d661996ea",
         "type": "product_launch",
-        "age_hours": 7.0,
+        "age_hours": 7.23,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -800,7 +949,7 @@
             "published_at": "2026-12-03T15:21:00+00:00",
             "id": "29ee72ce870d661996ea",
             "type": "product_launch",
-            "age_hours": 7.0,
+            "age_hours": 7.23,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -818,7 +967,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -836,7 +985,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -930,7 +1079,7 @@
         "published_at": "2026-12-03T04:22:00+00:00",
         "id": "435723340ec045fb691a",
         "type": "financing",
-        "age_hours": 17.98,
+        "age_hours": 18.22,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -949,7 +1098,7 @@
             "published_at": "2026-12-03T04:22:00+00:00",
             "id": "435723340ec045fb691a",
             "type": "financing",
-            "age_hours": 17.98,
+            "age_hours": 18.22,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -967,7 +1116,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -985,7 +1134,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1029,449 +1178,6 @@
               "Price data is stale or future-dated.",
               "Regular-session chart checks wait for the market to open.",
               "Matched headline contains an adverse event; no bullish catalyst credit."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
-      "ticker": "DJT",
-      "name": "Trump Media & Technology Group",
-      "asset_type": "stock",
-      "price": 4.335,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": -7.569297,
-      "volume": 6456118.0,
-      "dollar_volume": 27987271.53,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:01+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 9.109,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHlLNy1WQ1VNUVA2TGI3Tk13SlFBUDg3bGNNZnNzRGRrMHpSOWN5a19aUHU3YUFCeXhuOFNmRnNScG5IVGt1MDlmWDFkc3B6Ukc4MnJQdjZ5Y2xqYzN3a201VzdPMlBqcThxS2o0cGNnSG1MZDRWMzlfT1RfUmZLU0djSmlTX1lhclFsYWF4QkdrQ1g4MVg3dVN2bFY2cWtvWmNlMThnYndhUm1hN2U3Qmd4YlEwLWhpNk1OVWUyYjRKSmhtLVdhem5lX1hON2hRS0RObzZ2WTJsSXVKYkEtY1JSRVpBaGVvWFE?oc=5",
-        "source": "Foreign Policy Journal",
-        "published_at": "2026-12-03T13:53:00+00:00",
-        "id": "ad5623f7f2a526993883",
-        "type": "merger",
-        "age_hours": 8.46,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHlLNy1WQ1VNUVA2TGI3Tk13SlFBUDg3bGNNZnNzRGRrMHpSOWN5a19aUHU3YUFCeXhuOFNmRnNScG5IVGt1MDlmWDFkc3B6Ukc4MnJQdjZ5Y2xqYzN3a201VzdPMlBqcThxS2o0cGNnSG1MZDRWMzlfT1RfUmZLU0djSmlTX1lhclFsYWF4QkdrQ1g4MVg3dVN2bFY2cWtvWmNlMThnYndhUm1hN2U3Qmd4YlEwLWhpNk1OVWUyYjRKSmhtLVdhem5lX1hON2hRS0RObzZ2WTJsSXVKYkEtY1JSRVpBaGVvWFE?oc=5",
-            "source": "Foreign Policy Journal",
-            "published_at": "2026-12-03T13:53:00+00:00",
-            "id": "ad5623f7f2a526993883",
-            "type": "merger",
-            "age_hours": 8.46,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "DWAC_US_EQ",
-        "isin": "US25400Q1058",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 1,
-        "label": "Research rank only",
-        "reasons": [
-          "notional liquidity"
-        ]
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
-      "ticker": "STRR",
-      "name": "Star Equity Holdings",
-      "asset_type": "stock",
-      "price": 8.71,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": -3.4903002,
-      "volume": 8019.0,
-      "dollar_volume": 69845.49,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:00+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 7.613,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnNQbGRjN0FWLW8ycGJrd3pTUnRJMUtwYnlZUVZxNVdtZ25uTnU2TW9leVUzaHBncFF1VnpsdndLZUNOT1U2eFU2bXlUd1JZM2ZGS2dFenA2NTNhdjJDQkZqRVFxZnNFb29iRTI3VzFjVDZVcXZFTHN6Z3JZWjFrU1I4UEQyd1o2b0NKZVhodWJLcHdBYmN1Zmp0Q2FGbEhlMVVnQlctQ0N6UUk?oc=5",
-        "source": "Nasdaq",
-        "published_at": "2026-12-03T01:38:00+00:00",
-        "id": "bb08ccc792621024ced4",
-        "type": "merger",
-        "age_hours": 20.71,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnNQbGRjN0FWLW8ycGJrd3pTUnRJMUtwYnlZUVZxNVdtZ25uTnU2TW9leVUzaHBncFF1VnpsdndLZUNOT1U2eFU2bXlUd1JZM2ZGS2dFenA2NTNhdjJDQkZqRVFxZnNFb29iRTI3VzFjVDZVcXZFTHN6Z3JZWjFrU1I4UEQyd1o2b0NKZVhodWJLcHdBYmN1Zmp0Q2FGbEhlMVVnQlctQ0N6UUk?oc=5",
-            "source": "Nasdaq",
-            "published_at": "2026-12-03T01:38:00+00:00",
-            "id": "bb08ccc792621024ced4",
-            "type": "merger",
-            "age_hours": 20.71,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "HSON_US_EQ",
-        "isin": "US4437872058",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 0,
-        "label": "Research rank only",
-        "reasons": []
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
-      "ticker": "VCIG",
-      "name": "VCI Global",
-      "asset_type": "stock",
-      "price": 3.135,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": 5.201341,
-      "volume": 152195.0,
-      "dollar_volume": 477131.32499999995,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:01+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 4.244,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-        "source": "Nasdaq",
-        "published_at": "2026-12-02T23:18:00+00:00",
-        "id": "157720069884f67163c7",
-        "type": "partnership",
-        "age_hours": 23.05,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": "2026-11-05",
-        "event_date_source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-        "event_date_precision": "day",
-        "event_time_status": "REPORTED_OLDER",
-        "freshness": "REPORTED OLDER",
-        "timing_reason": "Headline explicitly reports an event date; verify the source and exact event time before entry.",
-        "summary": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-            "source": "Nasdaq",
-            "published_at": "2026-12-02T23:18:00+00:00",
-            "id": "157720069884f67163c7",
-            "type": "partnership",
-            "age_hours": 23.05,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": "2026-11-05",
-            "event_date_source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-            "event_date_precision": "day",
-            "event_time_status": "REPORTED_OLDER",
-            "freshness": "REPORTED OLDER",
-            "timing_reason": "Headline explicitly reports an event date; verify the source and exact event time before entry."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "VCIG_US_EQ",
-        "isin": "VGG982181379",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 0,
-        "label": "Research rank only",
-        "reasons": []
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Headline explicitly reports an event date; verify the source and exact event time before entry."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Headline explicitly reports an event date; verify the source and exact event time before entry."
             ],
             "plan": null,
             "missing_fields": [
@@ -1522,7 +1228,7 @@
         "published_at": "2026-12-03T19:19:00+00:00",
         "id": "add9b022acddd81635c4",
         "type": "earnings",
-        "age_hours": 3.03,
+        "age_hours": 3.27,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1541,7 +1247,7 @@
             "published_at": "2026-12-03T19:19:00+00:00",
             "id": "add9b022acddd81635c4",
             "type": "earnings",
-            "age_hours": 3.03,
+            "age_hours": 3.27,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1559,7 +1265,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1577,7 +1283,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1637,24 +1343,24 @@
       }
     },
     {
-      "ticker": "NLST",
-      "name": "Netlist",
+      "ticker": "SUPA",
+      "name": "Superplanet",
       "asset_type": "stock",
-      "price": null,
+      "price": 3.73,
       "currency": "USD",
       "eur_per_unit": null,
-      "change": 0,
-      "volume": 0,
-      "dollar_volume": 0,
+      "change": -14.840184,
+      "volume": 105253.0,
+      "dollar_volume": 392593.69,
       "session": "CLOSED",
-      "observed_at": null,
+      "observed_at": "2026-12-03T21:00:00+00:00",
       "source": "Yahoo broad exchange snapshot",
       "discovery_route": "catalyst_first",
       "selection_evidence": {
         "fresh_publication": true,
         "adverse": true,
         "broker_status": "LISTED_API",
-        "snapshot_score": 0.0,
+        "snapshot_score": -11.76,
         "relative_volume_available": false,
         "snapshot_change_pct": null,
         "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
@@ -1663,13 +1369,13 @@
       "history_status": "NOT_REQUESTED",
       "data_issue": "Regular-session chart checks wait for the market to open.",
       "catalyst": {
-        "title": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlETTZuOTZhOUJtTk5KdVhiN2NRaklWaDNZTXY4UG5xNjZJYUd3VlZ6V1BOOHJTeDFoNlBXVXdtbDhpVWxuVFlycjRPRjU1RUp3eVNQNDFEZzdxazlZVFlRa2NBUHI2RmRZTkEzVWRUdEJjVy1RbzJ1cThDTnRSdWUyRjBlcVk0OUhJWDlBSFZjdU5fRF9kZFI2aFA?oc=5",
+        "title": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjRiR1U2WE9wckh5eVA0Wk1KZXdGRnFpcWx0NEYtNk9rV1NJQjllcWZCSl9SbU9ScFY1dFBnTFlDQXg1NnF1bDJZZC0zQ1Z2TzZJMmVncDFaTUF3Q21nUll1bG4xbTBJVnduQXUwOHRhXy13d1U4RTJtTG1UcWZBMGJBRFpNMjgzT1dQMnB4TjhpVnhSbXRDNFNQeHA?oc=5",
         "source": "TradingView",
-        "published_at": "2026-12-03T20:48:57+00:00",
-        "id": "16673666743c53b14a5f",
+        "published_at": "2026-12-03T16:56:55+00:00",
+        "id": "3d556aca24194b5754be",
         "type": "financing",
-        "age_hours": 1.53,
+        "age_hours": 5.64,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -1678,17 +1384,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
+        "summary": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlETTZuOTZhOUJtTk5KdVhiN2NRaklWaDNZTXY4UG5xNjZJYUd3VlZ6V1BOOHJTeDFoNlBXVXdtbDhpVWxuVFlycjRPRjU1RUp3eVNQNDFEZzdxazlZVFlRa2NBUHI2RmRZTkEzVWRUdEJjVy1RbzJ1cThDTnRSdWUyRjBlcVk0OUhJWDlBSFZjdU5fRF9kZFI2aFA?oc=5",
+            "title": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjRiR1U2WE9wckh5eVA0Wk1KZXdGRnFpcWx0NEYtNk9rV1NJQjllcWZCSl9SbU9ScFY1dFBnTFlDQXg1NnF1bDJZZC0zQ1Z2TzZJMmVncDFaTUF3Q21nUll1bG4xbTBJVnduQXUwOHRhXy13d1U4RTJtTG1UcWZBMGJBRFpNMjgzT1dQMnB4TjhpVnhSbXRDNFNQeHA?oc=5",
             "source": "TradingView",
-            "published_at": "2026-12-03T20:48:57+00:00",
-            "id": "16673666743c53b14a5f",
+            "published_at": "2026-12-03T16:56:55+00:00",
+            "id": "3d556aca24194b5754be",
             "type": "financing",
-            "age_hours": 1.53,
+            "age_hours": 5.64,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -1706,7 +1412,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1715,8 +1421,8 @@
           "product": "INVEST"
         },
         "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "NLST_US_EQ",
-        "isin": "US64118P1093",
+        "broker_instrument_id": "SLGG_US_EQ",
+        "isin": "US86804F5098",
         "dealer_exclusions": [],
         "reason": "Asset identity matched the official broker instrument catalogue."
       },
@@ -1724,7 +1430,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1743,13 +1449,12 @@
           "News lead for research; event timing and entry require verification.",
           "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
           "US regular market session is closed.",
-          "Price timestamp missing.",
+          "Price data is stale or future-dated.",
           "Regular-session chart checks wait for the market to open.",
           "Matched headline contains an adverse event; no bullish catalyst credit."
         ],
         "plan": null,
         "missing_fields": [
-          "price",
           "entry",
           "support",
           "resistance_1",
@@ -1764,13 +1469,12 @@
             "reasons": [
               "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
               "US regular market session is closed.",
-              "Price timestamp missing.",
+              "Price data is stale or future-dated.",
               "Regular-session chart checks wait for the market to open.",
               "Matched headline contains an adverse event; no bullish catalyst credit."
             ],
             "plan": null,
             "missing_fields": [
-              "price",
               "entry",
               "support",
               "resistance_1",
@@ -1818,7 +1522,7 @@
         "published_at": "2026-12-03T15:19:00+00:00",
         "id": "25a5ff471136c7c1f0b3",
         "type": "partnership",
-        "age_hours": 7.03,
+        "age_hours": 7.27,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1837,7 +1541,7 @@
             "published_at": "2026-12-03T15:19:00+00:00",
             "id": "25a5ff471136c7c1f0b3",
             "type": "partnership",
-            "age_hours": 7.03,
+            "age_hours": 7.27,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1855,7 +1559,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "UNVERIFIED",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1870,7 +1574,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1934,19 +1638,19 @@
       "name": "Starknet",
       "coin_id": "starknet",
       "asset_type": "crypto",
-      "price": 0.03369,
+      "price": 0.03365,
       "currency": "EUR",
       "eur_per_unit": 1,
-      "change_24h": 42.16996,
+      "change_24h": 42.96493,
       "change_1h": -1.0136,
-      "acceleration": -2.770681666666667,
+      "acceleration": -2.803805416666667,
       "discovery_route": "catalyst_first",
       "change_7d": 17.7303,
-      "volume": 452298071.0,
-      "dollar_volume": 452298071.0,
-      "market_cap": 265339388,
+      "volume": 454187777.0,
+      "dollar_volume": 454187777.0,
+      "market_cap": 266694523,
       "session": "24/7",
-      "observed_at": "2026-12-03T22:20:00+00:00",
+      "observed_at": "2026-12-03T22:35:00+00:00",
       "source": "Kraken EUR candles",
       "history_status": "OK",
       "catalyst": {
@@ -1956,7 +1660,7 @@
         "published_at": "2026-12-03T20:36:55+00:00",
         "id": "7c50760c678096c7e0d1",
         "type": "crypto_event",
-        "age_hours": 1.73,
+        "age_hours": 1.97,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1975,7 +1679,7 @@
             "published_at": "2026-12-03T20:36:55+00:00",
             "id": "7c50760c678096c7e0d1",
             "type": "crypto_event",
-            "age_hours": 1.73,
+            "age_hours": 1.97,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1993,7 +1697,7 @@
       "broker_availability": {
         "broker": "Robinhood Europe crypto",
         "status": "LISTED_PUBLIC",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
         "account_verified": false,
         "capabilities": {
@@ -2009,10 +1713,10 @@
       "structure_status": "COMPLETE",
       "structure_issues": [],
       "entry": 0.03395,
-      "support": 0.03306,
-      "momentum_pct": -0.11858879335904238,
-      "reference_price": 0.03355589756150375,
-      "extension_pct": 0.3996389554189683,
+      "support": 0.03328,
+      "momentum_pct": -0.1187295933511412,
+      "reference_price": 0.0336094871312705,
+      "extension_pct": 0.12053997899839075,
       "resistance_zones": [
         {
           "lower": 0.03461,
@@ -2097,16 +1801,16 @@
           "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
         ],
         "interval": "5m",
-        "recent_volume_ratio": 0.735982824618956,
-        "observed_at": "2026-12-03T22:20:00+00:00",
+        "recent_volume_ratio": 0.3621666603147154,
+        "observed_at": "2026-12-03T22:35:00+00:00",
         "higher_timeframe": {
           "interval": "15m",
-          "observed_at": "2026-12-03T22:15:00+00:00",
-          "momentum_pct": -3.527030933795916,
-          "trend": "FALLING"
+          "observed_at": "2026-12-03T22:30:00+00:00",
+          "momentum_pct": 0.4500450045004545,
+          "trend": "RISING"
         }
       },
-      "structure_observed_at": "2026-12-03T22:20:00+00:00",
+      "structure_observed_at": "2026-12-03T22:35:00+00:00",
       "structure_source": "Kraken completed 5-minute EUR OHLCV",
       "candle_evidence": {
         "provider": "Kraken",
@@ -2120,7 +1824,7 @@
         "broker": "Robinhood Europe crypto",
         "status": "UNSUPPORTED",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "SPOT",
@@ -2463,6 +2167,155 @@
       }
     },
     {
+      "ticker": "CM",
+      "name": "Canadian Imperial Bank of Commerce",
+      "asset_type": "stock",
+      "price": 108.89,
+      "currency": "USD",
+      "eur_per_unit": null,
+      "change": 3.41913,
+      "volume": 1219883.0,
+      "dollar_volume": 132833059.87,
+      "session": "CLOSED",
+      "observed_at": "2026-12-03T21:00:02+00:00",
+      "source": "Yahoo broad exchange snapshot",
+      "discovery_route": "catalyst_first",
+      "selection_evidence": {
+        "fresh_publication": true,
+        "adverse": false,
+        "broker_status": "LISTED_API",
+        "snapshot_score": 15.31,
+        "relative_volume_available": true,
+        "snapshot_change_pct": 0.022964221742527435,
+        "acceleration_status": "OBSERVED_BETWEEN_SNAPSHOTS"
+      },
+      "selection_lane": "PRIORITY",
+      "history_status": "NOT_REQUESTED",
+      "data_issue": "Regular-session chart checks wait for the market to open.",
+      "catalyst": {
+        "title": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW9lTW4yUG1zX212c21kQnFueEFrQTVrRkNoS1R0VTZEZ0hLTVNCRzNESlRTMk9OSmt5WDBNWTQ4LVlFT2Etc2c0eXl4T2VsdFdVNGFyWmo3dmpfWWhQSzlxbVVvWEFYa2JWOTJxaGQxNFFVVmNFQUJaekR4bnNNUGlvZWFwZmo1aFl4RVlaWGt5QnhlZVlndF9mUHFQS3QxOGxybGFxT0RHWXJ2cFhobzNkbnZwZw?oc=5",
+        "source": "Nasdaq",
+        "published_at": "2026-12-03T17:18:00+00:00",
+        "id": "6f98d43d570eb6d01a50",
+        "type": "earnings",
+        "age_hours": 5.28,
+        "confidence": "headline_evidence",
+        "adverse": false,
+        "event_at": null,
+        "event_date_source": null,
+        "event_date_precision": null,
+        "event_time_status": "UNVERIFIED",
+        "freshness": "EVENT DATE UNVERIFIED",
+        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
+        "summary": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+        "eligible_for_points": false,
+        "headlines": [
+          {
+            "title": "Canadian Imperial Bank of Commerce Reports Earnings Coverage on Subordinated Indebtedness as at October 31, 2026 - Nasdaq",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW9lTW4yUG1zX212c21kQnFueEFrQTVrRkNoS1R0VTZEZ0hLTVNCRzNESlRTMk9OSmt5WDBNWTQ4LVlFT2Etc2c0eXl4T2VsdFdVNGFyWmo3dmpfWWhQSzlxbVVvWEFYa2JWOTJxaGQxNFFVVmNFQUJaekR4bnNNUGlvZWFwZmo1aFl4RVlaWGt5QnhlZVlndF9mUHFQS3QxOGxybGFxT0RHWXJ2cFhobzNkbnZwZw?oc=5",
+            "source": "Nasdaq",
+            "published_at": "2026-12-03T17:18:00+00:00",
+            "id": "6f98d43d570eb6d01a50",
+            "type": "earnings",
+            "age_hours": 5.28,
+            "confidence": "headline_evidence",
+            "adverse": false,
+            "event_at": null,
+            "event_date_source": null,
+            "event_date_precision": null,
+            "event_time_status": "UNVERIFIED",
+            "freshness": "EVENT DATE UNVERIFIED",
+            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
+          }
+        ],
+        "verification": "Headline and asset identity matched; read source before trading.",
+        "retrieval_status": "OK",
+        "discovery_route": "broad_event_news"
+      },
+      "broker_availability": {
+        "broker": "Trading 212 Invest",
+        "status": "LISTED_API",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
+        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "INVEST"
+        },
+        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
+        "broker_instrument_id": "CM_US_EQ",
+        "isin": "CA1360691010",
+        "dealer_exclusions": [],
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "short_broker_availability": {
+        "broker": "Trading 212 CFD",
+        "status": "UNVERIFIED",
+        "source": "https://www.trading212.com/trading-instruments/cfd",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "CFD",
+          "short": false
+        },
+        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "CATALYST WATCH",
+        "reasons": [
+          "News lead for research; event timing and entry require verification.",
+          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+          "US regular market session is closed.",
+          "Price data is stale or future-dated.",
+          "Regular-session chart checks wait for the market to open.",
+          "Recent article publication does not establish when the underlying event occurred."
+        ],
+        "plan": null,
+        "missing_fields": [
+          "entry",
+          "support",
+          "resistance_1",
+          "resistance_2",
+          "momentum_pct",
+          "extension_pct"
+        ],
+        "route": "CATALYST_LED",
+        "assessments": [
+          {
+            "status": "NOT_EVALUATED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "US regular market session is closed.",
+              "Price data is stale or future-dated.",
+              "Regular-session chart checks wait for the market to open.",
+              "Recent article publication does not establish when the underlying event occurred."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "entry",
+              "support",
+              "resistance_1",
+              "resistance_2",
+              "momentum_pct",
+              "extension_pct"
+            ],
+            "route": "CATALYST_LED"
+          }
+        ],
+        "trade_assessment_status": "NOT_EVALUATED",
+        "research_only": true
+      }
+    },
+    {
       "ticker": "CPRT",
       "name": "Copart",
       "asset_type": "stock",
@@ -2612,24 +2465,24 @@
       }
     },
     {
-      "ticker": "BSX",
-      "name": "Boston Scientific",
+      "ticker": "T",
+      "name": "AT&T",
       "asset_type": "stock",
-      "price": 44.1,
+      "price": 22.89,
       "currency": "USD",
       "eur_per_unit": null,
-      "change": 0.0226771,
-      "volume": 14335209.0,
-      "dollar_volume": 632182716.9,
+      "change": -0.694143,
+      "volume": 39321744.0,
+      "dollar_volume": 900074720.16,
       "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:02+00:00",
+      "observed_at": "2026-12-03T21:01:32+00:00",
       "source": "Yahoo broad exchange snapshot",
       "discovery_route": "catalyst_first",
       "selection_evidence": {
         "fresh_publication": true,
         "adverse": false,
         "broker_status": "LISTED_API",
-        "snapshot_score": 12.119,
+        "snapshot_score": 13.114,
         "relative_volume_available": true,
         "snapshot_change_pct": null,
         "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
@@ -2638,13 +2491,13 @@
       "history_status": "NOT_REQUESTED",
       "data_issue": "Regular-session chart checks wait for the market to open.",
       "catalyst": {
-        "title": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2ZXOEZYM1BPNWVULWVLNVdiUVp3RVNrNVNsNG94eHpQY1dOUVVVcHBPSUp0VG0zSktPOFNZaEhLRFJXNjhkMHkwcUptbnlVWFhkSGU4dmlBU0g5cl9RTjJnWjhhMzdVLTM4UnhXVHd3WEZnTUhSQkU4cVJSQkFJdjZVZE9aa2Qxc1hhZUZpaUZMd0pXSmZsSml6cFMzN21YUURpTHZUVXhYNnVPM1lCRDdiTW5IOFZGaXE1MDZBWnpYQld6cjFKUzh6LV9UTFhUQUtONEJkX1N6UQ?oc=5",
-        "source": "Benzinga",
-        "published_at": "2026-12-03T17:04:38+00:00",
-        "id": "dba728420da36a5d2978",
-        "type": "regulatory",
-        "age_hours": 5.27,
+        "title": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDRuUlJicWdpZXlTWFFlc3ZWakdCdG5wc3ZESVA4Yk9YZkE1Z25Qc3hLQm1tNWg4NU1NRFVnb2hRU0U4UlhSeTk5cVRqRXpiUmNEa0UxVXpJMmNOc3l0WlpYaWlDWXlvMmRaUmZRVERSQnlZR3p0SlBlT3FGRDc4cW9UUG10bWQ4aUZKLW5YODNyaDk2Y1VieDliRFVwNE5pZHFHWDFyV193TXZHWUdrRVZWWEI?oc=5",
+        "source": "Kalkine Media",
+        "published_at": "2026-12-03T22:03:00+00:00",
+        "id": "e340880009b81be65399",
+        "type": "partnership",
+        "age_hours": 0.53,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -2653,17 +2506,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
+        "summary": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "Boston Scientific Wins FDA Approval for Device That Cracks Hardened Calcium in Heart Arteries - Benzinga",
-            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY2ZXOEZYM1BPNWVULWVLNVdiUVp3RVNrNVNsNG94eHpQY1dOUVVVcHBPSUp0VG0zSktPOFNZaEhLRFJXNjhkMHkwcUptbnlVWFhkSGU4dmlBU0g5cl9RTjJnWjhhMzdVLTM4UnhXVHd3WEZnTUhSQkU4cVJSQkFJdjZVZE9aa2Qxc1hhZUZpaUZMd0pXSmZsSml6cFMzN21YUURpTHZUVXhYNnVPM1lCRDdiTW5IOFZGaXE1MDZBWnpYQld6cjFKUzh6LV9UTFhUQUtONEJkX1N6UQ?oc=5",
-            "source": "Benzinga",
-            "published_at": "2026-12-03T17:04:38+00:00",
-            "id": "dba728420da36a5d2978",
-            "type": "regulatory",
-            "age_hours": 5.27,
+            "title": "AT&T (NYSE:T) Expands Enterprise Connectivity Through AWS Partnership - Kalkine Media",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcDRuUlJicWdpZXlTWFFlc3ZWakdCdG5wc3ZESVA4Yk9YZkE1Z25Qc3hLQm1tNWg4NU1NRFVnb2hRU0U4UlhSeTk5cVRqRXpiUmNEa0UxVXpJMmNOc3l0WlpYaWlDWXlvMmRaUmZRVERSQnlZR3p0SlBlT3FGRDc4cW9UUG10bWQ4aUZKLW5YODNyaDk2Y1VieDliRFVwNE5pZHFHWDFyV193TXZHWUdrRVZWWEI?oc=5",
+            "source": "Kalkine Media",
+            "published_at": "2026-12-03T22:03:00+00:00",
+            "id": "e340880009b81be65399",
+            "type": "partnership",
+            "age_hours": 0.53,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2681,7 +2534,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2690,8 +2543,8 @@
           "product": "INVEST"
         },
         "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "BSX_US_EQ",
-        "isin": "US1011371077",
+        "broker_instrument_id": "T_US_EQ",
+        "isin": "US00206R1023",
         "dealer_exclusions": [],
         "reason": "Asset identity matched the official broker instrument catalogue."
       },
@@ -2699,7 +2552,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -3208,449 +3061,6 @@
       }
     },
     {
-      "ticker": "DJT",
-      "name": "Trump Media & Technology Group",
-      "asset_type": "stock",
-      "price": 4.335,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": -7.569297,
-      "volume": 6456118.0,
-      "dollar_volume": 27987271.53,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:01+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 9.109,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHlLNy1WQ1VNUVA2TGI3Tk13SlFBUDg3bGNNZnNzRGRrMHpSOWN5a19aUHU3YUFCeXhuOFNmRnNScG5IVGt1MDlmWDFkc3B6Ukc4MnJQdjZ5Y2xqYzN3a201VzdPMlBqcThxS2o0cGNnSG1MZDRWMzlfT1RfUmZLU0djSmlTX1lhclFsYWF4QkdrQ1g4MVg3dVN2bFY2cWtvWmNlMThnYndhUm1hN2U3Qmd4YlEwLWhpNk1OVWUyYjRKSmhtLVdhem5lX1hON2hRS0RObzZ2WTJsSXVKYkEtY1JSRVpBaGVvWFE?oc=5",
-        "source": "Foreign Policy Journal",
-        "published_at": "2026-12-03T13:53:00+00:00",
-        "id": "ad5623f7f2a526993883",
-        "type": "merger",
-        "age_hours": 8.46,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Trump Media (NASDAQ: DJT) Clears $883.5M In Debt Using Bitcoin Financing Ahead Of Landmark Fusion Merger Vote - Foreign Policy Journal",
-            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeHlLNy1WQ1VNUVA2TGI3Tk13SlFBUDg3bGNNZnNzRGRrMHpSOWN5a19aUHU3YUFCeXhuOFNmRnNScG5IVGt1MDlmWDFkc3B6Ukc4MnJQdjZ5Y2xqYzN3a201VzdPMlBqcThxS2o0cGNnSG1MZDRWMzlfT1RfUmZLU0djSmlTX1lhclFsYWF4QkdrQ1g4MVg3dVN2bFY2cWtvWmNlMThnYndhUm1hN2U3Qmd4YlEwLWhpNk1OVWUyYjRKSmhtLVdhem5lX1hON2hRS0RObzZ2WTJsSXVKYkEtY1JSRVpBaGVvWFE?oc=5",
-            "source": "Foreign Policy Journal",
-            "published_at": "2026-12-03T13:53:00+00:00",
-            "id": "ad5623f7f2a526993883",
-            "type": "merger",
-            "age_hours": 8.46,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "DWAC_US_EQ",
-        "isin": "US25400Q1058",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 1,
-        "label": "Research rank only",
-        "reasons": [
-          "notional liquidity"
-        ]
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
-      "ticker": "STRR",
-      "name": "Star Equity Holdings",
-      "asset_type": "stock",
-      "price": 8.71,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": -3.4903002,
-      "volume": 8019.0,
-      "dollar_volume": 69845.49,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:00+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 7.613,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnNQbGRjN0FWLW8ycGJrd3pTUnRJMUtwYnlZUVZxNVdtZ25uTnU2TW9leVUzaHBncFF1VnpsdndLZUNOT1U2eFU2bXlUd1JZM2ZGS2dFenA2NTNhdjJDQkZqRVFxZnNFb29iRTI3VzFjVDZVcXZFTHN6Z3JZWjFrU1I4UEQyd1o2b0NKZVhodWJLcHdBYmN1Zmp0Q2FGbEhlMVVnQlctQ0N6UUk?oc=5",
-        "source": "Nasdaq",
-        "published_at": "2026-12-03T01:38:00+00:00",
-        "id": "bb08ccc792621024ced4",
-        "type": "merger",
-        "age_hours": 20.71,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Star Equity Holdings, Inc. Announces Termination of Merger Agreement with Harte Hanks - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnNQbGRjN0FWLW8ycGJrd3pTUnRJMUtwYnlZUVZxNVdtZ25uTnU2TW9leVUzaHBncFF1VnpsdndLZUNOT1U2eFU2bXlUd1JZM2ZGS2dFenA2NTNhdjJDQkZqRVFxZnNFb29iRTI3VzFjVDZVcXZFTHN6Z3JZWjFrU1I4UEQyd1o2b0NKZVhodWJLcHdBYmN1Zmp0Q2FGbEhlMVVnQlctQ0N6UUk?oc=5",
-            "source": "Nasdaq",
-            "published_at": "2026-12-03T01:38:00+00:00",
-            "id": "bb08ccc792621024ced4",
-            "type": "merger",
-            "age_hours": 20.71,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "HSON_US_EQ",
-        "isin": "US4437872058",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 0,
-        "label": "Research rank only",
-        "reasons": []
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
-      "ticker": "VCIG",
-      "name": "VCI Global",
-      "asset_type": "stock",
-      "price": 3.135,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": 5.201341,
-      "volume": 152195.0,
-      "dollar_volume": 477131.32499999995,
-      "session": "CLOSED",
-      "observed_at": "2026-12-03T21:00:01+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 4.244,
-        "relative_volume_available": true,
-        "snapshot_change_pct": null,
-        "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-        "source": "Nasdaq",
-        "published_at": "2026-12-02T23:18:00+00:00",
-        "id": "157720069884f67163c7",
-        "type": "partnership",
-        "age_hours": 22.81,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": "2026-11-05",
-        "event_date_source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-        "event_date_precision": "day",
-        "event_time_status": "REPORTED_OLDER",
-        "freshness": "REPORTED OLDER",
-        "timing_reason": "Headline explicitly reports an event date; verify the source and exact event time before entry.",
-        "summary": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "VCI Global Limited Enters Strategic Partnership Agreement with GeoX Intelligence on November 5, 2026 - Nasdaq",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-            "source": "Nasdaq",
-            "published_at": "2026-12-02T23:18:00+00:00",
-            "id": "157720069884f67163c7",
-            "type": "partnership",
-            "age_hours": 22.81,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": "2026-11-05",
-            "event_date_source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGpKQkZDbkFDbUhadzhVU0lkVXQ3d2tlOEMtVTMtUkROYU84Q2dhLXZrWnpPMjhpZDg4d29PVWNRX1JZNVlBUjhTQ1R3dENadmJqd3FJZ2w0OFFnSmVablBQeXVWcUU1TXlERW9iWkZNNzM1QXpaM004NlFMbE5QbmhtU1BPbmZzenh5RzlkU1N5a0ZhNlNwYWZEMTFFMGJNemowZW5fMnNqLUMteEQyQ01kLVg2MUVmRmc?oc=5",
-            "event_date_precision": "day",
-            "event_time_status": "REPORTED_OLDER",
-            "freshness": "REPORTED OLDER",
-            "timing_reason": "Headline explicitly reports an event date; verify the source and exact event time before entry."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:06:36.895245+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "VCIG_US_EQ",
-        "isin": "VGG982181379",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:06:36.895245+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 0,
-        "label": "Research rank only",
-        "reasons": []
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Headline explicitly reports an event date; verify the source and exact event time before entry."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Headline explicitly reports an event date; verify the source and exact event time before entry."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
-    {
       "ticker": "RGCO",
       "name": "RGC Resources",
       "asset_type": "stock",
@@ -3798,24 +3208,24 @@
       }
     },
     {
-      "ticker": "NLST",
-      "name": "Netlist",
+      "ticker": "SUPA",
+      "name": "Superplanet",
       "asset_type": "stock",
-      "price": null,
+      "price": 3.73,
       "currency": "USD",
       "eur_per_unit": null,
-      "change": 0,
-      "volume": 0,
-      "dollar_volume": 0,
+      "change": -14.840184,
+      "volume": 105253.0,
+      "dollar_volume": 392593.69,
       "session": "CLOSED",
-      "observed_at": null,
+      "observed_at": "2026-12-03T21:00:00+00:00",
       "source": "Yahoo broad exchange snapshot",
       "discovery_route": "catalyst_first",
       "selection_evidence": {
         "fresh_publication": true,
         "adverse": true,
         "broker_status": "LISTED_API",
-        "snapshot_score": 0.0,
+        "snapshot_score": -11.76,
         "relative_volume_available": false,
         "snapshot_change_pct": null,
         "acceleration_status": "UNAVAILABLE_FROM_SINGLE_SNAPSHOT"
@@ -3824,13 +3234,13 @@
       "history_status": "NOT_REQUESTED",
       "data_issue": "Regular-session chart checks wait for the market to open.",
       "catalyst": {
-        "title": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlETTZuOTZhOUJtTk5KdVhiN2NRaklWaDNZTXY4UG5xNjZJYUd3VlZ6V1BOOHJTeDFoNlBXVXdtbDhpVWxuVFlycjRPRjU1RUp3eVNQNDFEZzdxazlZVFlRa2NBUHI2RmRZTkEzVWRUdEJjVy1RbzJ1cThDTnRSdWUyRjBlcVk0OUhJWDlBSFZjdU5fRF9kZFI2aFA?oc=5",
+        "title": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjRiR1U2WE9wckh5eVA0Wk1KZXdGRnFpcWx0NEYtNk9rV1NJQjllcWZCSl9SbU9ScFY1dFBnTFlDQXg1NnF1bDJZZC0zQ1Z2TzZJMmVncDFaTUF3Q21nUll1bG4xbTBJVnduQXUwOHRhXy13d1U4RTJtTG1UcWZBMGJBRFpNMjgzT1dQMnB4TjhpVnhSbXRDNFNQeHA?oc=5",
         "source": "TradingView",
-        "published_at": "2026-12-03T20:48:57+00:00",
-        "id": "16673666743c53b14a5f",
+        "published_at": "2026-12-03T16:56:55+00:00",
+        "id": "3d556aca24194b5754be",
         "type": "financing",
-        "age_hours": 1.53,
+        "age_hours": 5.64,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -3839,17 +3249,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
+        "summary": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "Dilution adjustment of Netlist, Inc. \u2013 NASDAQ:NLST - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUlETTZuOTZhOUJtTk5KdVhiN2NRaklWaDNZTXY4UG5xNjZJYUd3VlZ6V1BOOHJTeDFoNlBXVXdtbDhpVWxuVFlycjRPRjU1RUp3eVNQNDFEZzdxazlZVFlRa2NBUHI2RmRZTkEzVWRUdEJjVy1RbzJ1cThDTnRSdWUyRjBlcVk0OUhJWDlBSFZjdU5fRF9kZFI2aFA?oc=5",
+            "title": "Dilution adjustment of Super League Enterprise, Inc. \u2013 NASDAQ:SUPA - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjRiR1U2WE9wckh5eVA0Wk1KZXdGRnFpcWx0NEYtNk9rV1NJQjllcWZCSl9SbU9ScFY1dFBnTFlDQXg1NnF1bDJZZC0zQ1Z2TzZJMmVncDFaTUF3Q21nUll1bG4xbTBJVnduQXUwOHRhXy13d1U4RTJtTG1UcWZBMGJBRFpNMjgzT1dQMnB4TjhpVnhSbXRDNFNQeHA?oc=5",
             "source": "TradingView",
-            "published_at": "2026-12-03T20:48:57+00:00",
-            "id": "16673666743c53b14a5f",
+            "published_at": "2026-12-03T16:56:55+00:00",
+            "id": "3d556aca24194b5754be",
             "type": "financing",
-            "age_hours": 1.53,
+            "age_hours": 5.64,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -3867,7 +3277,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -3876,8 +3286,8 @@
           "product": "INVEST"
         },
         "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "NLST_US_EQ",
-        "isin": "US64118P1093",
+        "broker_instrument_id": "SLGG_US_EQ",
+        "isin": "US86804F5098",
         "dealer_exclusions": [],
         "reason": "Asset identity matched the official broker instrument catalogue."
       },
@@ -3885,7 +3295,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -3904,13 +3314,12 @@
           "News lead for research; event timing and entry require verification.",
           "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
           "US regular market session is closed.",
-          "Price timestamp missing.",
+          "Price data is stale or future-dated.",
           "Regular-session chart checks wait for the market to open.",
           "Matched headline contains an adverse event; no bullish catalyst credit."
         ],
         "plan": null,
         "missing_fields": [
-          "price",
           "entry",
           "support",
           "resistance_1",
@@ -3925,13 +3334,12 @@
             "reasons": [
               "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
               "US regular market session is closed.",
-              "Price timestamp missing.",
+              "Price data is stale or future-dated.",
               "Regular-session chart checks wait for the market to open.",
               "Matched headline contains an adverse event; no bullish catalyst credit."
             ],
             "plan": null,
             "missing_fields": [
-              "price",
               "entry",
               "support",
               "resistance_1",
@@ -4275,14 +3683,16 @@
     }
   ],
   "unavailable_signals": [
-    "stock:CM",
-    "stock:SUPA"
-  ],
-  "changed_signals": [
     "stock:BSX",
     "stock:DJT",
     "stock:STRR",
+    "stock:VCIG",
     "stock:NLST"
+  ],
+  "changed_signals": [
+    "stock:CM",
+    "stock:T",
+    "stock:SUPA"
   ],
   "invalidated_signals": [],
   "health": {
@@ -4303,20 +3713,16 @@
       },
       "catalyst_discovery": {
         "queries": 5,
-        "headlines_received": 168,
-        "matched_events": 14,
-        "matched_assets": 14,
+        "headlines_received": 167,
+        "matched_events": 11,
+        "matched_assets": 11,
         "failed_queries": 0,
         "errors": [],
         "primary_sources": {
           "feeds_requested": 3,
-          "feeds_received": 1,
-          "headlines_received": 20,
+          "feeds_received": 2,
+          "headlines_received": 40,
           "failures": [
-            {
-              "source": "GlobeNewswire issuer releases",
-              "error": "HTTPError"
-            },
             {
               "source": "SEC EDGAR 8-K filings",
               "error": "HTTPError"
@@ -4344,26 +3750,34 @@
           "snapshot_at": 1796331602.0
         },
         {
-          "symbol": "CPRT",
+          "symbol": "CM",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
           "rank": 3,
+          "snapshot_price": 108.89,
+          "snapshot_at": 1796331602.0
+        },
+        {
+          "symbol": "CPRT",
+          "state": "DEFERRED",
+          "discovery_route": "catalyst_first",
+          "rank": 4,
           "snapshot_price": 27.77,
           "snapshot_at": 1796331601.0
         },
         {
-          "symbol": "BSX",
+          "symbol": "T",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 4,
-          "snapshot_price": 44.1,
-          "snapshot_at": 1796331602.0
+          "rank": 5,
+          "snapshot_price": 22.89,
+          "snapshot_at": 1796331692.0
         },
         {
           "symbol": "CMPS",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 5,
+          "rank": 6,
           "snapshot_price": 9.71,
           "snapshot_at": 1796331601.0
         },
@@ -4371,7 +3785,7 @@
           "symbol": "ENB",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 6,
+          "rank": 7,
           "snapshot_price": 48.47,
           "snapshot_at": 1796331602.0
         },
@@ -4379,82 +3793,50 @@
           "symbol": "CBIO",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 7,
-          "snapshot_price": 23.27,
-          "snapshot_at": 1796331601.0
-        },
-        {
-          "symbol": "DJT",
-          "state": "DEFERRED",
-          "discovery_route": "catalyst_first",
           "rank": 8,
-          "snapshot_price": 4.335,
-          "snapshot_at": 1796331601.0
-        },
-        {
-          "symbol": "STRR",
-          "state": "DEFERRED",
-          "discovery_route": "catalyst_first",
-          "rank": 9,
-          "snapshot_price": 8.71,
-          "snapshot_at": 1796331600.0
-        },
-        {
-          "symbol": "VCIG",
-          "state": "DEFERRED",
-          "discovery_route": "catalyst_first",
-          "rank": 10,
-          "snapshot_price": 3.135,
+          "snapshot_price": 23.27,
           "snapshot_at": 1796331601.0
         },
         {
           "symbol": "RGCO",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 11,
+          "rank": 9,
           "snapshot_price": 21.89,
           "snapshot_at": 1796331600.0
         },
         {
-          "symbol": "NLST",
+          "symbol": "SUPA",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 12,
-          "snapshot_price": null,
-          "snapshot_at": null
-        },
-        {
-          "symbol": "HHS",
-          "state": "DEFERRED",
-          "discovery_route": "catalyst_first",
-          "rank": 13,
-          "snapshot_price": 4.43,
-          "snapshot_at": 1796331601.0
+          "rank": 10,
+          "snapshot_price": 3.73,
+          "snapshot_at": 1796331600.0
         },
         {
           "symbol": "SLNH",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 14,
+          "rank": 11,
           "snapshot_price": 0.3963,
           "snapshot_at": 1796331600.0
         }
       ],
       "listed_snapshot_records": 5854,
       "rotation": {
-        "priority_slots_used": 14,
+        "priority_slots_used": 11,
         "rotation_slots_used": 0,
-        "rotation_pool": 14,
+        "rotation_pool": 11,
         "oldest_deferred_minutes": 0
       },
-      "discovered_candidates": 14,
+      "discovered_candidates": 11,
       "broker_excluded_candidates": 0,
-      "shortlisted_candidates": 14,
+      "shortlisted_candidates": 11,
       "shortlist_limit": 150,
       "deep_check_limit": 120,
       "catalyst_reserved_slots": 20,
-      "catalyst_selected": 14,
-      "selected_candidates": 14,
+      "catalyst_selected": 11,
+      "selected_candidates": 11,
       "deferred_candidates": 0,
       "outside_shortlist": 0,
       "selection_policy": "fresh catalyst in either direction, broker listing, volume/liquidity, absolute early move; extension penalty",
@@ -4462,7 +3844,7 @@
       "unquoted_listings": 65,
       "history_requested": 0,
       "history_received": 0,
-      "history_not_requested": 14,
+      "history_not_requested": 11,
       "chart_failures": 0,
       "budget_deferred": 0,
       "coverage_pct": 0.0
@@ -4472,10 +3854,10 @@
         "priority_slots_used": 20,
         "rotation_slots_used": 10,
         "rotation_pool": 67,
-        "oldest_deferred_minutes": 61.0
+        "oldest_deferred_minutes": 45.3
       },
-      "discovered_candidates": 115,
-      "broker_or_identity_excluded": 48,
+      "discovered_candidates": 114,
+      "broker_or_identity_excluded": 47,
       "deferred_candidates": 37,
       "candle_providers": {
         "pairs": {
@@ -4494,8 +3876,8 @@
       "history_not_requested": 0,
       "catalyst_discovery": {
         "queries": 2,
-        "headlines_received": 180,
-        "matched_events": 2,
+        "headlines_received": 179,
+        "matched_events": 1,
         "matched_assets": 1,
         "failed_queries": 0,
         "errors": [],
@@ -4518,8 +3900,8 @@
     "errors": [],
     "cadence": {
       "target_minutes": 15,
-      "previous_scan_at": "2026-12-03T22:06:36.895205+00:00",
-      "actual_gap_minutes": 14.3,
+      "previous_scan_at": "2026-12-03T22:20:52.362056+00:00",
+      "actual_gap_minutes": 14.2,
       "status": "ON_CADENCE",
       "notice": "GitHub scheduling is best-effort; gaps are measured, not guaranteed."
     },
@@ -4528,32 +3910,32 @@
         "status": "OK",
         "records": 17198,
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "evidence": "authenticated_metadata"
       },
       "crypto": {
         "status": "OK",
         "records": 97,
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00"
+        "checked_at": "2026-12-03T22:35:04.179990+00:00"
       },
       "cfd": {
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-03T22:20:52.362094+00:00",
+        "checked_at": "2026-12-03T22:35:04.179990+00:00",
         "error": "HTTPError",
         "api_credentials_configured": true,
         "http_status": 403
       }
     },
     "news": {
-      "checked": 44,
+      "checked": 41,
       "failed": 0
     },
     "rotation_state": {
       "status": "LOADED",
       "persistence": "PERSISTED",
-      "tracked_candidates": 4362
+      "tracked_candidates": 4363
     }
   },
   "notice": "Scores rank research only. ACTIONABLE NOW is provisional and requires live price, broker availability, spread, fees and source verification.",
