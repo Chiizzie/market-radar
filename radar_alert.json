@@ -1,157 +1,8 @@
 {
   "schema_version": 2,
   "kind": "scan_update",
-  "generated_at": "2026-12-18T22:22:21.556859+00:00",
+  "generated_at": "2026-12-18T22:36:10.270636+00:00",
   "potential_signals": [
-    {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "asset_type": "stock",
-      "price": 245.37,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": 5.98678,
-      "volume": 3668784.0,
-      "dollar_volume": 900209530.08,
-      "session": "CLOSED",
-      "observed_at": "2026-12-18T21:00:03+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 22.752,
-        "relative_volume_available": true,
-        "snapshot_change_pct": 0.0774940859776585,
-        "acceleration_status": "OBSERVED_BETWEEN_SNAPSHOTS"
-      },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
-      "catalyst": {
-        "title": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2RJZ1lNS3hfNjYyVHRwYVhVVFhqUmNuRXBNR3FNd2JIeW4tMWIxRlp1aG5PeHVMSUR3TVZUSzlwTjB6V2E5TFFRX1VqVDlTbVJkY3BUOWhCVGNub2RZdmJYWFpCN3ExS1FEd0tqOWhCWF9zNjAwLWl1X1R4b3BfaXZGRF84R092dWw5dElyRndJTTRpOGpISFoxakFmb2RrTVVQWThEUTc2aFFJM1FSNnlTZnRobE1UQzQ5TmVoc3dEZkhSazV2ZkdmQVdyZw?oc=5",
-        "source": "Business Wire",
-        "published_at": "2026-12-18T12:05:00+00:00",
-        "id": "5e5e5f63432c36a38204",
-        "type": "partnership",
-        "age_hours": 10.27,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2RJZ1lNS3hfNjYyVHRwYVhVVFhqUmNuRXBNR3FNd2JIeW4tMWIxRlp1aG5PeHVMSUR3TVZUSzlwTjB6V2E5TFFRX1VqVDlTbVJkY3BUOWhCVGNub2RZdmJYWFpCN3ExS1FEd0tqOWhCWF9zNjAwLWl1X1R4b3BfaXZGRF84R092dWw5dElyRndJTTRpOGpISFoxakFmb2RrTVVQWThEUTc2aFFJM1FSNnlTZnRobE1UQzQ5TmVoc3dEZkhSazV2ZkdmQVdyZw?oc=5",
-            "source": "Business Wire",
-            "published_at": "2026-12-18T12:05:00+00:00",
-            "id": "5e5e5f63432c36a38204",
-            "type": "partnership",
-            "age_hours": 10.27,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "DRI_US_EQ",
-        "isin": "US2371941053",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
-      },
-      "score": {
-        "score": 1,
-        "label": "Research rank only",
-        "reasons": [
-          "notional liquidity"
-        ]
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "NOT_EVALUATED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
-            ],
-            "route": "CATALYST_LED"
-          }
-        ],
-        "trade_assessment_status": "NOT_EVALUATED",
-        "research_only": true
-      }
-    },
     {
       "ticker": "MITT",
       "name": "TPG Mortgage Investment Trust",
@@ -185,7 +36,7 @@
         "published_at": "2026-12-18T00:49:00+00:00",
         "id": "29ba142db219105afd74",
         "type": "merger",
-        "age_hours": 21.54,
+        "age_hours": 21.77,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -204,7 +55,7 @@
             "published_at": "2026-12-18T00:49:00+00:00",
             "id": "29ba142db219105afd74",
             "type": "merger",
-            "age_hours": 21.54,
+            "age_hours": 21.77,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -222,7 +73,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -240,7 +91,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -334,7 +185,7 @@
         "published_at": "2026-12-18T12:13:35+00:00",
         "id": "6d4e52309cb04553410a",
         "type": "product_launch",
-        "age_hours": 10.13,
+        "age_hours": 10.36,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -353,7 +204,7 @@
             "published_at": "2026-12-18T12:13:35+00:00",
             "id": "6d4e52309cb04553410a",
             "type": "product_launch",
-            "age_hours": 10.13,
+            "age_hours": 10.36,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -371,7 +222,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -389,7 +240,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -483,7 +334,7 @@
         "published_at": "2026-12-18T14:18:00+00:00",
         "id": "9297488ce170da5c6db0",
         "type": "merger",
-        "age_hours": 8.05,
+        "age_hours": 8.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -502,7 +353,7 @@
             "published_at": "2026-12-18T14:18:00+00:00",
             "id": "9297488ce170da5c6db0",
             "type": "merger",
-            "age_hours": 8.05,
+            "age_hours": 8.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -520,7 +371,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -538,7 +389,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -632,7 +483,7 @@
         "published_at": "2026-12-17T23:08:00+00:00",
         "id": "03b35f5398774e4478d0",
         "type": "financing",
-        "age_hours": 23.22,
+        "age_hours": 23.45,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -651,7 +502,7 @@
             "published_at": "2026-12-17T23:08:00+00:00",
             "id": "03b35f5398774e4478d0",
             "type": "financing",
-            "age_hours": 23.22,
+            "age_hours": 23.45,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -669,7 +520,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -687,7 +538,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -781,7 +632,7 @@
         "published_at": "2026-12-18T13:08:00+00:00",
         "id": "d0bd52985211c5379bbe",
         "type": "financing",
-        "age_hours": 9.22,
+        "age_hours": 9.45,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -800,7 +651,7 @@
             "published_at": "2026-12-18T13:08:00+00:00",
             "id": "d0bd52985211c5379bbe",
             "type": "financing",
-            "age_hours": 9.22,
+            "age_hours": 9.45,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -818,7 +669,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -836,7 +687,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -930,7 +781,7 @@
         "published_at": "2026-12-17T23:08:00+00:00",
         "id": "03b35f5398774e4478d0",
         "type": "financing",
-        "age_hours": 23.22,
+        "age_hours": 23.45,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -949,7 +800,7 @@
             "published_at": "2026-12-17T23:08:00+00:00",
             "id": "03b35f5398774e4478d0",
             "type": "financing",
-            "age_hours": 23.22,
+            "age_hours": 23.45,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -967,7 +818,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -985,7 +836,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1079,7 +930,7 @@
         "published_at": "2026-12-18T04:18:00+00:00",
         "id": "71819bd443e3b256ce05",
         "type": "merger",
-        "age_hours": 18.05,
+        "age_hours": 18.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1098,7 +949,7 @@
             "published_at": "2026-12-18T04:18:00+00:00",
             "id": "71819bd443e3b256ce05",
             "type": "merger",
-            "age_hours": 18.05,
+            "age_hours": 18.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1116,7 +967,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1134,7 +985,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1228,7 +1079,7 @@
         "published_at": "2026-12-18T13:59:00+00:00",
         "id": "dede63c81e0b4560f93d",
         "type": "partnership",
-        "age_hours": 8.37,
+        "age_hours": 8.6,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1247,7 +1098,7 @@
             "published_at": "2026-12-18T13:59:00+00:00",
             "id": "dede63c81e0b4560f93d",
             "type": "partnership",
-            "age_hours": 8.37,
+            "age_hours": 8.6,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1265,7 +1116,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1283,7 +1134,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1377,7 +1228,7 @@
         "published_at": "2026-12-18T14:03:00+00:00",
         "id": "254b40d4d22f385c2633",
         "type": "partnership",
-        "age_hours": 8.3,
+        "age_hours": 8.53,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1396,7 +1247,7 @@
             "published_at": "2026-12-18T14:03:00+00:00",
             "id": "254b40d4d22f385c2633",
             "type": "partnership",
-            "age_hours": 8.3,
+            "age_hours": 8.53,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1414,7 +1265,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1432,7 +1283,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1526,7 +1377,7 @@
         "published_at": "2026-12-18T14:18:00+00:00",
         "id": "9297488ce170da5c6db0",
         "type": "merger",
-        "age_hours": 8.05,
+        "age_hours": 8.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1545,7 +1396,7 @@
             "published_at": "2026-12-18T14:18:00+00:00",
             "id": "9297488ce170da5c6db0",
             "type": "merger",
-            "age_hours": 8.05,
+            "age_hours": 8.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1563,7 +1414,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "UNVERIFIED",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1578,7 +1429,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1672,7 +1523,7 @@
         "published_at": "2026-12-18T02:18:00+00:00",
         "id": "c85d6ac3b733a4f392c5",
         "type": "merger",
-        "age_hours": 20.05,
+        "age_hours": 20.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1691,7 +1542,7 @@
             "published_at": "2026-12-18T02:18:00+00:00",
             "id": "c85d6ac3b733a4f392c5",
             "type": "merger",
-            "age_hours": 20.05,
+            "age_hours": 20.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1709,7 +1560,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "UNVERIFIED",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1724,7 +1575,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1818,7 +1669,7 @@
         "published_at": "2026-12-18T00:49:00+00:00",
         "id": "29ba142db219105afd74",
         "type": "merger",
-        "age_hours": 21.54,
+        "age_hours": 21.77,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1837,7 +1688,7 @@
             "published_at": "2026-12-18T00:49:00+00:00",
             "id": "29ba142db219105afd74",
             "type": "merger",
-            "age_hours": 21.54,
+            "age_hours": 21.77,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -1855,7 +1706,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -1873,7 +1724,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -1965,7 +1816,7 @@
         "published_at": "2026-12-18T14:18:00+00:00",
         "id": "e1dfa1019e3ff0f6cfb8",
         "type": "merger",
-        "age_hours": 8.05,
+        "age_hours": 8.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -1984,7 +1835,7 @@
             "published_at": "2026-12-18T14:18:00+00:00",
             "id": "e1dfa1019e3ff0f6cfb8",
             "type": "merger",
-            "age_hours": 8.05,
+            "age_hours": 8.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2002,7 +1853,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2020,7 +1871,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -2112,7 +1963,7 @@
         "published_at": "2026-12-18T11:39:00+00:00",
         "id": "ccac468e65eeb13cc61d",
         "type": "merger",
-        "age_hours": 10.7,
+        "age_hours": 10.93,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -2131,7 +1982,7 @@
             "published_at": "2026-12-18T11:39:00+00:00",
             "id": "ccac468e65eeb13cc61d",
             "type": "merger",
-            "age_hours": 10.7,
+            "age_hours": 10.93,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2149,7 +2000,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2167,7 +2018,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -2259,7 +2110,7 @@
         "published_at": "2026-12-18T16:24:39+00:00",
         "id": "4f4e71fdf19aad6e3bbc",
         "type": "merger",
-        "age_hours": 5.94,
+        "age_hours": 6.17,
         "confidence": "headline_evidence",
         "adverse": true,
         "event_at": null,
@@ -2278,7 +2129,7 @@
             "published_at": "2026-12-18T16:24:39+00:00",
             "id": "4f4e71fdf19aad6e3bbc",
             "type": "merger",
-            "age_hours": 5.94,
+            "age_hours": 6.17,
             "confidence": "headline_evidence",
             "adverse": true,
             "event_at": null,
@@ -2296,7 +2147,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2314,7 +2165,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -2406,7 +2257,7 @@
         "published_at": "2026-12-18T08:00:00+00:00",
         "id": "6357bc5f52befdfafde4",
         "type": "merger",
-        "age_hours": 14.35,
+        "age_hours": 14.58,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -2425,7 +2276,7 @@
             "published_at": "2026-12-18T08:00:00+00:00",
             "id": "6357bc5f52befdfafde4",
             "type": "merger",
-            "age_hours": 14.35,
+            "age_hours": 14.58,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2443,7 +2294,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "LISTED_API",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2461,7 +2312,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -2553,7 +2404,7 @@
         "published_at": "2026-12-18T04:18:00+00:00",
         "id": "c1f8cac33bd94df9f6bf",
         "type": "merger",
-        "age_hours": 18.05,
+        "age_hours": 18.28,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -2572,7 +2423,7 @@
             "published_at": "2026-12-18T04:18:00+00:00",
             "id": "c1f8cac33bd94df9f6bf",
             "type": "merger",
-            "age_hours": 18.05,
+            "age_hours": 18.28,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2590,7 +2441,7 @@
       "broker_availability": {
         "broker": "Trading 212 Invest",
         "status": "UNVERIFIED",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
         "account_verified": false,
         "capabilities": {
@@ -2605,7 +2456,7 @@
         "broker": "Trading 212 CFD",
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "CFD",
@@ -2665,33 +2516,285 @@
       }
     },
     {
+      "symbol": "MON",
+      "name": "Monad",
+      "coin_id": "monad",
+      "asset_type": "crypto",
+      "price": 0.00829,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 9.79691,
+      "change_1h": 1.9084,
+      "acceleration": 1.5001954166666667,
+      "discovery_route": "recent_momentum",
+      "change_7d": 37.2041,
+      "volume": 39042227.0,
+      "dollar_volume": 39042227.0,
+      "market_cap": 214932102,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "PRIORITY",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No historical resistance above the trigger/current history price in the lookback."
+      ],
+      "entry": 0.00837,
+      "support": 0.00825,
+      "momentum_pct": 0.48484848484848797,
+      "reference_price": 0.008326275506738447,
+      "extension_pct": -0.4356750711538293,
+      "resistance_zones": [],
+      "chart_analysis": {
+        "setups": [
+          {
+            "pattern": "EARLY_RANGE_BREAKOUT",
+            "entry": 0.00837837,
+            "support": 0.00825,
+            "resistance_1": 0.008480000000000001,
+            "resistance_2": 0.008590000000000002,
+            "momentum_pct": 0.48484848484848797,
+            "extension_pct": -0.4356750711538293,
+            "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
+            "target_basis": {
+              "origin": 0.00837,
+              "measured_height": 0.00022000000000000144,
+              "fractions": [
+                0.5,
+                1.0
+              ],
+              "uncapped_targets": [
+                0.008480000000000001,
+                0.008590000000000002
+              ],
+              "overhead_levels": [],
+              "resistance_zones": [],
+              "resistance_mode": "swing_zones"
+            },
+            "observed_at": "2026-12-18T22:35:00+00:00",
+            "evidence": {
+              "range_high": 0.00837,
+              "range_low": 0.00815,
+              "confirmation": "Completed close above range required"
+            },
+            "stage": "DEVELOPING"
+          }
+        ],
+        "issues": [],
+        "interval": "5m",
+        "recent_volume_ratio": 0.07070619212419221,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 0.8515815085158307,
+          "trend": "RISING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "MONEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "catalyst": {
+        "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczlmeUJQaFlJS1lCeGNEci1idWdYMFJ2TUhvS0hXMW9qalFTaGt1cXBpbExycnFLWWNVMUFVODlsY3JEcnZ6cElpc2ZTVDRjNmpWTS1kZ2dYZ3NpUVd6eDZXamtFdDJ6b254bHZucXYtUU1FRk5CNjN0VVU2Y09FN25WcHBZeVZwQUNtYlpsVQ?oc=5",
+        "source": "The Defiant",
+        "published_at": "2026-12-18T09:29:54+00:00",
+        "id": "af16923b0381b14d0399",
+        "type": "crypto_event",
+        "age_hours": 13.1,
+        "confidence": "headline_evidence",
+        "adverse": true,
+        "event_at": null,
+        "event_date_source": null,
+        "event_date_precision": null,
+        "event_time_status": "UNVERIFIED",
+        "freshness": "EVENT DATE UNVERIFIED",
+        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
+        "summary": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
+        "eligible_for_points": false,
+        "headlines": [
+          {
+            "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczlmeUJQaFlJS1lCeGNEci1idWdYMFJ2TUhvS0hXMW9qalFTaGt1cXBpbExycnFLWWNVMUFVODlsY3JEcnZ6cElpc2ZTVDRjNmpWTS1kZ2dYZ3NpUVd6eDZXamtFdDJ6b254bHZucXYtUU1FRk5CNjN0VVU2Y09FN25WcHBZeVZwQUNtYlpsVQ?oc=5",
+            "source": "The Defiant",
+            "published_at": "2026-12-18T09:29:54+00:00",
+            "id": "af16923b0381b14d0399",
+            "type": "crypto_event",
+            "age_hours": 13.1,
+            "confidence": "headline_evidence",
+            "adverse": true,
+            "event_at": null,
+            "event_date_source": null,
+            "event_date_precision": null,
+            "event_time_status": "UNVERIFIED",
+            "freshness": "EVENT DATE UNVERIFIED",
+            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
+          }
+        ],
+        "verification": "Headline and asset identity matched; read source before trading.",
+        "retrieval_status": "OK",
+        "headlines_checked": 9
+      },
+      "score": {
+        "score": 3,
+        "label": "Research rank only",
+        "reasons": [
+          "positive recent momentum",
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "CATALYST WATCH",
+        "reasons": [
+          "News lead for research; event timing and entry require verification.",
+          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+          "Matched headline contains an adverse event; no bullish catalyst credit.",
+          "No historical resistance above the trigger/current history price in the lookback."
+        ],
+        "plan": null,
+        "missing_fields": [
+          "resistance_1",
+          "resistance_2"
+        ],
+        "route": "CATALYST_LED",
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "Matched headline contains an adverse event; no bullish catalyst credit.",
+              "No historical resistance above the trigger/current history price in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_1",
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          },
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "Matched headline contains an adverse event; no bullish catalyst credit.",
+              "Recent crypto bar volume is below 1.5x its preceding baseline.",
+              "TP1 reward/risk is below 1.5R.",
+              "TP2 reward/risk is below 2R.",
+              "Price is more than 1% below the trigger; wait for structure to improve."
+            ],
+            "plan": null,
+            "metrics": {
+              "stop_width_pct": 1.6306,
+              "rr1": 0.7439,
+              "rr2": 1.549,
+              "minimum_rr1": 1.5,
+              "minimum_rr2": 2.0
+            },
+            "route": "CHART_LED",
+            "direction": "LONG",
+            "pattern": "EARLY_RANGE_BREAKOUT",
+            "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
+            "pattern_evidence": {
+              "pattern": "EARLY_RANGE_BREAKOUT",
+              "entry": 0.00837837,
+              "support": 0.00825,
+              "resistance_1": 0.008480000000000001,
+              "resistance_2": 0.008590000000000002,
+              "momentum_pct": 0.48484848484848797,
+              "extension_pct": -0.4356750711538293,
+              "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
+              "target_basis": {
+                "origin": 0.00837,
+                "measured_height": 0.00022000000000000144,
+                "fractions": [
+                  0.5,
+                  1.0
+                ],
+                "uncapped_targets": [
+                  0.008480000000000001,
+                  0.008590000000000002
+                ],
+                "overhead_levels": [],
+                "resistance_zones": [],
+                "resistance_mode": "swing_zones"
+              },
+              "observed_at": "2026-12-18T22:35:00+00:00",
+              "evidence": {
+                "range_high": 0.00837,
+                "range_low": 0.00815,
+                "confirmation": "Completed close above range required"
+              },
+              "stage": "DEVELOPING"
+            }
+          }
+        ],
+        "trade_assessment_status": "REJECTED",
+        "research_only": true
+      }
+    },
+    {
       "symbol": "ETH",
       "name": "Ethereum",
       "coin_id": "ethereum",
       "asset_type": "crypto",
-      "price": 1424.24,
+      "price": 1419.56,
       "currency": "EUR",
       "eur_per_unit": 1,
-      "change_24h": 3.3205,
+      "change_24h": 3.08592,
       "change_1h": 2.0982,
-      "acceleration": 1.959845833333333,
+      "acceleration": 1.96962,
       "discovery_route": "catalyst_first",
       "change_7d": 6.3025,
-      "volume": 11116665399.0,
-      "dollar_volume": 11116665399.0,
-      "market_cap": 174744889069,
+      "volume": 10923331280.0,
+      "dollar_volume": 10923331280.0,
+      "market_cap": 173042862814,
       "session": "24/7",
-      "observed_at": "2026-12-18T22:20:00+00:00",
+      "observed_at": "2026-12-18T22:35:00+00:00",
       "source": "Kraken EUR candles",
       "history_status": "OK",
       "catalyst": {
-        "title": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Ym5JQUpmQUwtZFk2OUFqQnpEUlJCOWtEWklWWmRCd3V2QmNKVE02dFFtd3hwNTU2bVNZaERaMlY5RUw5TlZocnlKSGRwUDkwaUE1Rm5WZWlwUnR6N2VTNzJpNTRrV2ZVVFBPejdOclNUcU9RcXc?oc=5",
-        "source": "BigGo Finance",
-        "published_at": "2026-12-18T12:35:00+00:00",
-        "id": "b9db7f9c803dc291df32",
+        "title": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa2N3SWFvemR2OHNqUFpHeFpUU3AwUmpWYW1ubnA1eDdWc0lkTFpjdEIzbkNzZGVydFhhaXhZRUJUQVdYcWVwMlBCQll5bzVBR29pdGJjN0NkWHhSV0pDcmhpd1FGTXVUVFEwNE1jYjl3Zw?oc=5",
+        "source": "Crypto Briefing",
+        "published_at": "2026-12-18T11:32:03+00:00",
+        "id": "4edb2c3f37166c9b1cd1",
         "type": "crypto_event",
-        "age_hours": 9.77,
+        "age_hours": 11.05,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -2700,17 +2803,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
+        "summary": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Ym5JQUpmQUwtZFk2OUFqQnpEUlJCOWtEWklWWmRCd3V2QmNKVE02dFFtd3hwNTU2bVNZaERaMlY5RUw5TlZocnlKSGRwUDkwaUE1Rm5WZWlwUnR6N2VTNzJpNTRrV2ZVVFBPejdOclNUcU9RcXc?oc=5",
-            "source": "BigGo Finance",
-            "published_at": "2026-12-18T12:35:00+00:00",
-            "id": "b9db7f9c803dc291df32",
+            "title": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa2N3SWFvemR2OHNqUFpHeFpUU3AwUmpWYW1ubnA1eDdWc0lkTFpjdEIzbkNzZGVydFhhaXhZRUJUQVdYcWVwMlBCQll5bzVBR29pdGJjN0NkWHhSV0pDcmhpd1FGTXVUVFEwNE1jYjl3Zw?oc=5",
+            "source": "Crypto Briefing",
+            "published_at": "2026-12-18T11:32:03+00:00",
+            "id": "4edb2c3f37166c9b1cd1",
             "type": "crypto_event",
-            "age_hours": 9.77,
+            "age_hours": 11.05,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -2728,7 +2831,7 @@
       "broker_availability": {
         "broker": "Robinhood Europe crypto",
         "status": "LISTED_PUBLIC",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
         "account_verified": false,
         "capabilities": {
@@ -2746,10 +2849,10 @@
         "No historical resistance above the trigger/current history price in the lookback."
       ],
       "entry": 1441.56,
-      "support": 1405.14,
-      "momentum_pct": -0.4974290185557728,
-      "reference_price": 1426.707230318129,
-      "extension_pct": -0.1729317876645764,
+      "support": 1414.77,
+      "momentum_pct": -0.3285963039937112,
+      "reference_price": 1429.7249824706805,
+      "extension_pct": -0.7109746696259522,
       "resistance_zones": [],
       "chart_analysis": {
         "setups": [],
@@ -2757,16 +2860,16 @@
           "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
         ],
         "interval": "5m",
-        "recent_volume_ratio": 0.6601480773778569,
-        "observed_at": "2026-12-18T22:20:00+00:00",
+        "recent_volume_ratio": 0.6354591912840121,
+        "observed_at": "2026-12-18T22:35:00+00:00",
         "higher_timeframe": {
           "interval": "15m",
-          "observed_at": "2026-12-18T22:15:00+00:00",
-          "momentum_pct": 2.0062499108174814,
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 0.7312212316574085,
           "trend": "RISING"
         }
       },
-      "structure_observed_at": "2026-12-18T22:20:00+00:00",
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
       "structure_source": "Kraken completed 5-minute EUR OHLCV",
       "candle_evidence": {
         "provider": "Kraken",
@@ -2780,7 +2883,7 @@
         "broker": "Robinhood Europe crypto",
         "status": "UNSUPPORTED",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "SPOT",
@@ -2830,29 +2933,29 @@
       }
     },
     {
-      "symbol": "MON",
-      "name": "Monad",
-      "coin_id": "monad",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "coin_id": "ethena",
       "asset_type": "crypto",
-      "price": 0.00825,
+      "price": 0.11094,
       "currency": "EUR",
       "eur_per_unit": 1,
-      "change_24h": 9.1721,
-      "change_1h": 1.9084,
-      "acceleration": 1.5262291666666667,
+      "change_24h": 0.79355,
+      "change_1h": 3.6524,
+      "acceleration": 3.619335416666667,
       "discovery_route": "recent_momentum",
-      "change_7d": 37.2041,
-      "volume": 39133333.0,
-      "dollar_volume": 39133333.0,
-      "market_cap": 214299047,
+      "change_7d": 28.4111,
+      "volume": 245327391.0,
+      "dollar_volume": 245327391.0,
+      "market_cap": 1503802736,
       "session": "24/7",
-      "observed_at": "2026-12-18T22:20:00+00:00",
+      "observed_at": "2026-12-18T22:35:00+00:00",
       "source": "Kraken EUR candles",
       "history_status": "OK",
       "broker_availability": {
         "broker": "Robinhood Europe crypto",
         "status": "LISTED_PUBLIC",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
         "account_verified": false,
         "capabilities": {
@@ -2869,32 +2972,69 @@
       "structure_issues": [
         "No historical resistance above the trigger/current history price in the lookback."
       ],
-      "entry": 0.00837,
-      "support": 0.00822,
-      "momentum_pct": -0.8413461538461453,
-      "reference_price": 0.008325083010585977,
-      "extension_pct": -0.9018890321033757,
+      "entry": 0.11607,
+      "support": 0.11065,
+      "momentum_pct": -1.7099317799238123,
+      "reference_price": 0.11312205870610234,
+      "extension_pct": -1.9289418271386527,
       "resistance_zones": [],
       "chart_analysis": {
-        "setups": [],
-        "issues": [
-          "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
+        "setups": [
+          {
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "entry": 0.11053935,
+            "support": 0.11306,
+            "resistance_1": 0.11003,
+            "resistance_2": 0.10967,
+            "stop_reference": 0.11306,
+            "target_1": 0.11003,
+            "target_2": 0.10967,
+            "momentum_pct": -1.7099317799238123,
+            "extension_pct": 1.9289418271386476,
+            "observed_at": "2026-12-18T22:35:00+00:00",
+            "stage": "DEVELOPING",
+            "evidence": {
+              "range_high": 0.11607,
+              "range_low": 0.11065
+            },
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "target_basis": {
+              "origin": 0.11065,
+              "measured_height": 0.005420000000000008,
+              "uncapped_targets": [
+                0.10794,
+                0.10522999999999999
+              ],
+              "support_levels": [
+                0.11003,
+                0.10978,
+                0.10967,
+                0.1094,
+                0.10903,
+                0.10877,
+                0.10858,
+                0.1085
+              ]
+            }
+          }
         ],
+        "issues": [],
         "interval": "5m",
-        "recent_volume_ratio": 0.10453219370597622,
-        "observed_at": "2026-12-18T22:20:00+00:00",
+        "recent_volume_ratio": 2.107469600355542,
+        "observed_at": "2026-12-18T22:35:00+00:00",
         "higher_timeframe": {
           "interval": "15m",
-          "observed_at": "2026-12-18T22:15:00+00:00",
-          "momentum_pct": 0.8505467800729027,
-          "trend": "RISING"
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": -1.31989654864888,
+          "trend": "FALLING"
         }
       },
-      "structure_observed_at": "2026-12-18T22:20:00+00:00",
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
       "structure_source": "Kraken completed 5-minute EUR OHLCV",
       "candle_evidence": {
         "provider": "Kraken",
-        "pair": "MONEUR",
+        "pair": "ENAEUR",
         "currency": "EUR",
         "interval_minutes": 5,
         "failed_attempts": [],
@@ -2904,7 +3044,7 @@
         "broker": "Robinhood Europe crypto",
         "status": "UNSUPPORTED",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "SPOT",
@@ -2913,45 +3053,13 @@
         "reason": "Configured Robinhood Europe spot account does not establish short capability."
       },
       "catalyst": {
-        "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczlmeUJQaFlJS1lCeGNEci1idWdYMFJ2TUhvS0hXMW9qalFTaGt1cXBpbExycnFLWWNVMUFVODlsY3JEcnZ6cElpc2ZTVDRjNmpWTS1kZ2dYZ3NpUVd6eDZXamtFdDJ6b254bHZucXYtUU1FRk5CNjN0VVU2Y09FN25WcHBZeVZwQUNtYlpsVQ?oc=5",
-        "source": "The Defiant",
-        "published_at": "2026-12-18T09:29:54+00:00",
-        "id": "af16923b0381b14d0399",
-        "type": "crypto_event",
-        "age_hours": 12.87,
-        "confidence": "headline_evidence",
-        "adverse": true,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
+        "type": "unverified",
+        "summary": "No fresh, entity-matched event found.",
         "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "Monad\u2019s MON Jumps 34% in a Week Ahead of Token Unlock - The Defiant",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczlmeUJQaFlJS1lCeGNEci1idWdYMFJ2TUhvS0hXMW9qalFTaGt1cXBpbExycnFLWWNVMUFVODlsY3JEcnZ6cElpc2ZTVDRjNmpWTS1kZ2dYZ3NpUVd6eDZXamtFdDJ6b254bHZucXYtUU1FRk5CNjN0VVU2Y09FN25WcHBZeVZwQUNtYlpsVQ?oc=5",
-            "source": "The Defiant",
-            "published_at": "2026-12-18T09:29:54+00:00",
-            "id": "af16923b0381b14d0399",
-            "type": "crypto_event",
-            "age_hours": 12.87,
-            "confidence": "headline_evidence",
-            "adverse": true,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
+        "headlines": [],
+        "freshness": "STALE/UNVERIFIED",
         "retrieval_status": "OK",
-        "headlines_checked": 8
+        "headlines_checked": 9
       },
       "score": {
         "score": 1,
@@ -2961,25 +3069,64 @@
         ]
       },
       "qualification": {
-        "status": "CATALYST WATCH",
+        "status": "BEARISH WATCH",
         "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "Matched headline contains an adverse event; no bullish catalyst credit.",
-          "No historical resistance above the trigger/current history price in the lookback."
+          "Bearish chart detected; no approved executable short plan.",
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
         ],
         "plan": null,
-        "missing_fields": [
-          "resistance_1",
-          "resistance_2"
+        "route": "CHART_LED",
+        "direction": "SHORT",
+        "pattern": "EARLY_RANGE_BREAKDOWN",
+        "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+        "pattern_evidence": {
+          "direction": "SHORT",
+          "pattern": "EARLY_RANGE_BREAKDOWN",
+          "entry": 0.11053935,
+          "support": 0.11306,
+          "resistance_1": 0.11003,
+          "resistance_2": 0.10967,
+          "stop_reference": 0.11306,
+          "target_1": 0.11003,
+          "target_2": 0.10967,
+          "momentum_pct": -1.7099317799238123,
+          "extension_pct": 1.9289418271386476,
+          "observed_at": "2026-12-18T22:35:00+00:00",
+          "stage": "DEVELOPING",
+          "evidence": {
+            "range_high": 0.11607,
+            "range_low": 0.11065
+          },
+          "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+          "target_basis": {
+            "origin": 0.11065,
+            "measured_height": 0.005420000000000008,
+            "uncapped_targets": [
+              0.10794,
+              0.10522999999999999
+            ],
+            "support_levels": [
+              0.11003,
+              0.10978,
+              0.10967,
+              0.1094,
+              0.10903,
+              0.10877,
+              0.10858,
+              0.1085
+            ]
+          }
+        },
+        "research_only": true,
+        "blockers": [
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
         ],
-        "route": "CATALYST_LED",
         "assessments": [
           {
             "status": "REJECTED",
             "reasons": [
               "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "Matched headline contains an adverse event; no bullish catalyst credit.",
+              "No qualifying fresh catalyst found; this does not mean the asset identity is missing.",
               "No historical resistance above the trigger/current history price in the lookback."
             ],
             "plan": null,
@@ -2988,10 +3135,62 @@
               "resistance_2"
             ],
             "route": "CATALYST_LED"
+          },
+          {
+            "status": "BEARISH WATCH",
+            "reasons": [
+              "Bearish chart detected; no approved executable short plan.",
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ],
+            "plan": null,
+            "route": "CHART_LED",
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "pattern_evidence": {
+              "direction": "SHORT",
+              "pattern": "EARLY_RANGE_BREAKDOWN",
+              "entry": 0.11053935,
+              "support": 0.11306,
+              "resistance_1": 0.11003,
+              "resistance_2": 0.10967,
+              "stop_reference": 0.11306,
+              "target_1": 0.11003,
+              "target_2": 0.10967,
+              "momentum_pct": -1.7099317799238123,
+              "extension_pct": 1.9289418271386476,
+              "observed_at": "2026-12-18T22:35:00+00:00",
+              "stage": "DEVELOPING",
+              "evidence": {
+                "range_high": 0.11607,
+                "range_low": 0.11065
+              },
+              "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+              "target_basis": {
+                "origin": 0.11065,
+                "measured_height": 0.005420000000000008,
+                "uncapped_targets": [
+                  0.10794,
+                  0.10522999999999999
+                ],
+                "support_levels": [
+                  0.11003,
+                  0.10978,
+                  0.10967,
+                  0.1094,
+                  0.10903,
+                  0.10877,
+                  0.10858,
+                  0.1085
+                ]
+              }
+            },
+            "research_only": true,
+            "blockers": [
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ]
           }
-        ],
-        "trade_assessment_status": "REJECTED",
-        "research_only": true
+        ]
       }
     },
     {
@@ -2999,25 +3198,25 @@
       "name": "Solana",
       "coin_id": "solana",
       "asset_type": "crypto",
-      "price": 54.34,
+      "price": 54.03,
       "currency": "EUR",
       "eur_per_unit": 1,
-      "change_24h": 1.60477,
+      "change_24h": 1.19456,
       "change_1h": 1.5865,
-      "acceleration": 1.5196345833333333,
+      "acceleration": 1.5367266666666666,
       "discovery_route": "recent_momentum",
       "change_7d": 3.7564,
-      "volume": 2869300598.0,
-      "dollar_volume": 2869300598.0,
-      "market_cap": 32440534526,
+      "volume": 2810388505.0,
+      "dollar_volume": 2810388505.0,
+      "market_cap": 32147845749,
       "session": "24/7",
-      "observed_at": "2026-12-18T22:20:00+00:00",
+      "observed_at": "2026-12-18T22:35:00+00:00",
       "source": "Kraken EUR candles",
       "history_status": "OK",
       "broker_availability": {
         "broker": "Robinhood Europe crypto",
         "status": "LISTED_PUBLIC",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
         "account_verified": false,
         "capabilities": {
@@ -3035,56 +3234,27 @@
         "No historical resistance above the trigger/current history price in the lookback."
       ],
       "entry": 54.79,
-      "support": 53.75,
-      "momentum_pct": -0.6581352833638032,
-      "reference_price": 54.429023556636984,
-      "extension_pct": -0.16355898162373483,
+      "support": 53.96,
+      "momentum_pct": -0.5704821494295187,
+      "reference_price": 54.504684567922006,
+      "extension_pct": -0.8709059995209545,
       "resistance_zones": [],
       "chart_analysis": {
-        "setups": [
-          {
-            "direction": "SHORT",
-            "pattern": "RESISTANCE_REJECTION",
-            "entry": 54.43,
-            "support": 54.79,
-            "resistance_1": 54.135,
-            "resistance_2": 53.49,
-            "stop_reference": 54.79,
-            "target_1": 54.135,
-            "target_2": 53.49,
-            "momentum_pct": -0.6581352833638032,
-            "extension_pct": 0.16355898162374005,
-            "observed_at": "2026-12-18T22:20:00+00:00",
-            "stage": "CONFIRMED",
-            "evidence": {
-              "resistance_touches": 4
-            },
-            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
-            "target_basis": {
-              "origin": 54.79,
-              "measured_height": 1.3100000000000023,
-              "uncapped_targets": [
-                54.135,
-                53.48
-              ],
-              "support_levels": [
-                53.49
-              ]
-            }
-          }
+        "setups": [],
+        "issues": [
+          "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
         ],
-        "issues": [],
         "interval": "5m",
-        "recent_volume_ratio": 1.195384196056745,
-        "observed_at": "2026-12-18T22:20:00+00:00",
+        "recent_volume_ratio": 0.23140709716319166,
+        "observed_at": "2026-12-18T22:35:00+00:00",
         "higher_timeframe": {
           "interval": "15m",
-          "observed_at": "2026-12-18T22:15:00+00:00",
-          "momentum_pct": 1.6044776119402915,
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 0.6309148264984188,
           "trend": "RISING"
         }
       },
-      "structure_observed_at": "2026-12-18T22:20:00+00:00",
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
       "structure_source": "Kraken completed 5-minute EUR OHLCV",
       "candle_evidence": {
         "provider": "Kraken",
@@ -3098,7 +3268,7 @@
         "broker": "Robinhood Europe crypto",
         "status": "UNSUPPORTED",
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "account_verified": false,
         "capabilities": {
           "product": "SPOT",
@@ -3113,7 +3283,7 @@
         "published_at": "2026-12-18T07:20:53+00:00",
         "id": "72d66960c69aae4af63c",
         "type": "crypto_event",
-        "age_hours": 15.02,
+        "age_hours": 15.25,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -3132,7 +3302,7 @@
             "published_at": "2026-12-18T07:20:53+00:00",
             "id": "72d66960c69aae4af63c",
             "type": "crypto_event",
-            "age_hours": 15.02,
+            "age_hours": 15.25,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -3182,89 +3352,124 @@
               "resistance_2"
             ],
             "route": "CATALYST_LED"
-          },
-          {
-            "status": "BROKER_UNAVAILABLE",
-            "reasons": [
-              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
-            ],
-            "plan": null,
-            "route": "CHART_LED",
-            "direction": "SHORT",
-            "pattern": "RESISTANCE_REJECTION",
-            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
-            "pattern_evidence": {
-              "direction": "SHORT",
-              "pattern": "RESISTANCE_REJECTION",
-              "entry": 54.43,
-              "support": 54.79,
-              "resistance_1": 54.135,
-              "resistance_2": 53.49,
-              "stop_reference": 54.79,
-              "target_1": 54.135,
-              "target_2": 53.49,
-              "momentum_pct": -0.6581352833638032,
-              "extension_pct": 0.16355898162374005,
-              "observed_at": "2026-12-18T22:20:00+00:00",
-              "stage": "CONFIRMED",
-              "evidence": {
-                "resistance_touches": 4
-              },
-              "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
-              "target_basis": {
-                "origin": 54.79,
-                "measured_height": 1.3100000000000023,
-                "uncapped_targets": [
-                  54.135,
-                  53.48
-                ],
-                "support_levels": [
-                  53.49
-                ]
-              }
-            }
           }
         ],
         "trade_assessment_status": "REJECTED",
         "research_only": true
       }
-    }
-  ],
-  "comparison_signals": [
+    },
     {
-      "ticker": "DRI",
-      "name": "Darden Restaurants",
-      "asset_type": "stock",
-      "price": 245.37,
-      "currency": "USD",
-      "eur_per_unit": null,
-      "change": 5.98678,
-      "volume": 3601850.0,
-      "dollar_volume": 883785934.5,
-      "session": "CLOSED",
-      "observed_at": "2026-12-18T21:00:03+00:00",
-      "source": "Yahoo broad exchange snapshot",
-      "discovery_route": "catalyst_first",
-      "selection_evidence": {
-        "fresh_publication": true,
-        "adverse": false,
-        "broker_status": "LISTED_API",
-        "snapshot_score": 22.752,
-        "relative_volume_available": true,
-        "snapshot_change_pct": 0.0774940859776585,
-        "acceleration_status": "OBSERVED_BETWEEN_SNAPSHOTS"
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coin_id": "algorand",
+      "asset_type": "crypto",
+      "price": 0.09908,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 2.43269,
+      "change_1h": 0.3619,
+      "acceleration": 0.26053791666666665,
+      "discovery_route": "recent_momentum",
+      "change_7d": 5.2367,
+      "volume": 63397678.0,
+      "dollar_volume": 63397678.0,
+      "market_cap": 898565010,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
       },
-      "selection_lane": "PRIORITY",
-      "history_status": "NOT_REQUESTED",
-      "data_issue": "Regular-session chart checks wait for the market to open.",
+      "selection_lane": "ROTATION",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No second distinct historical resistance target in the lookback."
+      ],
+      "entry": 0.10001,
+      "support": 0.09861,
+      "momentum_pct": -0.6019261637239204,
+      "reference_price": 0.09946856421190474,
+      "extension_pct": -0.3906402138035836,
+      "resistance_zones": [
+        {
+          "lower": 0.10056,
+          "upper": 0.10056,
+          "touches": 1,
+          "confirmed_at": "2026-12-18 19:50:00+00:00",
+          "pivot_times": [
+            "2026-12-18 19:40:00+00:00"
+          ]
+        },
+        {
+          "lower": 0.10077,
+          "upper": 0.10086,
+          "touches": 2,
+          "confirmed_at": "2026-12-18 20:10:00+00:00",
+          "pivot_times": [
+            "2026-12-18 20:00:00+00:00",
+            "2026-12-18 19:20:00+00:00"
+          ]
+        }
+      ],
+      "resistance_1": 0.10056,
+      "chart_analysis": {
+        "setups": [],
+        "issues": [
+          "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
+        ],
+        "interval": "5m",
+        "recent_volume_ratio": 1.4697995518357636,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 1.7732677326773416,
+          "trend": "RISING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "ALGOEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
       "catalyst": {
-        "title": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2RJZ1lNS3hfNjYyVHRwYVhVVFhqUmNuRXBNR3FNd2JIeW4tMWIxRlp1aG5PeHVMSUR3TVZUSzlwTjB6V2E5TFFRX1VqVDlTbVJkY3BUOWhCVGNub2RZdmJYWFpCN3ExS1FEd0tqOWhCWF9zNjAwLWl1X1R4b3BfaXZGRF84R092dWw5dElyRndJTTRpOGpISFoxakFmb2RrTVVQWThEUTc2aFFJM1FSNnlTZnRobE1UQzQ5TmVoc3dEZkhSazV2ZkdmQVdyZw?oc=5",
-        "source": "Business Wire",
-        "published_at": "2026-12-18T12:05:00+00:00",
-        "id": "5e5e5f63432c36a38204",
-        "type": "partnership",
-        "age_hours": 9.56,
+        "title": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMW9mbU1HQmJ5dGpPb1lIT1ZPN2s3RXMzVVUxUk42dWJnNXRhUVgzQTNNSUxaVU1JT1dmR0t0Vi1hTWZZWk5kdXNBcDFNOUVwUjRCcWVpQl9xOGtkMUFZT1JHRHFwYnh6ckJqYmZPbU44Z3FEUE9VMmRFd3dXZFQ4YzZIRTlOMGQxaXc?oc=5",
+        "source": "Pluang",
+        "published_at": "2026-12-18T08:42:52+00:00",
+        "id": "db2c1db82be704061f9b",
+        "type": "crypto_event",
+        "age_hours": 13.89,
         "confidence": "headline_evidence",
         "adverse": false,
         "event_at": null,
@@ -3273,17 +3478,17 @@
         "event_time_status": "UNVERIFIED",
         "freshness": "EVENT DATE UNVERIFIED",
         "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
+        "summary": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
         "eligible_for_points": false,
         "headlines": [
           {
-            "title": "Uber and Darden Restaurants Announce Exclusive, First-of-its-Kind Partnership - Business Wire",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2RJZ1lNS3hfNjYyVHRwYVhVVFhqUmNuRXBNR3FNd2JIeW4tMWIxRlp1aG5PeHVMSUR3TVZUSzlwTjB6V2E5TFFRX1VqVDlTbVJkY3BUOWhCVGNub2RZdmJYWFpCN3ExS1FEd0tqOWhCWF9zNjAwLWl1X1R4b3BfaXZGRF84R092dWw5dElyRndJTTRpOGpISFoxakFmb2RrTVVQWThEUTc2aFFJM1FSNnlTZnRobE1UQzQ5TmVoc3dEZkhSazV2ZkdmQVdyZw?oc=5",
-            "source": "Business Wire",
-            "published_at": "2026-12-18T12:05:00+00:00",
-            "id": "5e5e5f63432c36a38204",
-            "type": "partnership",
-            "age_hours": 9.56,
+            "title": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMW9mbU1HQmJ5dGpPb1lIT1ZPN2s3RXMzVVUxUk42dWJnNXRhUVgzQTNNSUxaVU1JT1dmR0t0Vi1hTWZZWk5kdXNBcDFNOUVwUjRCcWVpQl9xOGtkMUFZT1JHRHFwYnh6ckJqYmZPbU44Z3FEUE9VMmRFd3dXZFQ4YzZIRTlOMGQxaXc?oc=5",
+            "source": "Pluang",
+            "published_at": "2026-12-18T08:42:52+00:00",
+            "id": "db2c1db82be704061f9b",
+            "type": "crypto_event",
+            "age_hours": 13.89,
             "confidence": "headline_evidence",
             "adverse": false,
             "event_at": null,
@@ -3296,36 +3501,7 @@
         ],
         "verification": "Headline and asset identity matched; read source before trading.",
         "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Trading 212 Invest",
-        "status": "LISTED_API",
-        "checked_at": "2026-12-18T21:38:28.207196+00:00",
-        "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "INVEST"
-        },
-        "note": "Authenticated instrument catalogue; confirm current buy permissions and live spread before entry.",
-        "broker_instrument_id": "DRI_US_EQ",
-        "isin": "US2371941053",
-        "dealer_exclusions": [],
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "short_broker_availability": {
-        "broker": "Trading 212 CFD",
-        "status": "UNVERIFIED",
-        "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T21:38:28.207196+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "CFD",
-          "short": false
-        },
-        "reason": "CFD short-opening permission is unverified; listing alone is insufficient."
+        "headlines_checked": 9
       },
       "score": {
         "score": 1,
@@ -3339,47 +3515,306 @@
         "reasons": [
           "News lead for research; event timing and entry require verification.",
           "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "US regular market session is closed.",
-          "Price data is stale or future-dated.",
-          "Regular-session chart checks wait for the market to open.",
-          "Recent article publication does not establish when the underlying event occurred."
+          "Recent article publication does not establish when the underlying event occurred.",
+          "No second distinct historical resistance target in the lookback."
         ],
         "plan": null,
         "missing_fields": [
-          "entry",
-          "support",
-          "resistance_1",
-          "resistance_2",
-          "momentum_pct",
-          "extension_pct"
+          "resistance_2"
         ],
         "route": "CATALYST_LED",
         "assessments": [
           {
-            "status": "NOT_EVALUATED",
+            "status": "REJECTED",
             "reasons": [
               "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "US regular market session is closed.",
-              "Price data is stale or future-dated.",
-              "Regular-session chart checks wait for the market to open.",
-              "Recent article publication does not establish when the underlying event occurred."
+              "Recent article publication does not establish when the underlying event occurred.",
+              "No second distinct historical resistance target in the lookback."
             ],
             "plan": null,
             "missing_fields": [
-              "entry",
-              "support",
-              "resistance_1",
-              "resistance_2",
-              "momentum_pct",
-              "extension_pct"
+              "resistance_2"
             ],
             "route": "CATALYST_LED"
           }
         ],
-        "trade_assessment_status": "NOT_EVALUATED",
+        "trade_assessment_status": "REJECTED",
         "research_only": true
       }
     },
+    {
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coin_id": "worldcoin-wld",
+      "asset_type": "crypto",
+      "price": 0.2196,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 4.36309,
+      "change_1h": 1.1975,
+      "acceleration": 1.0157045833333334,
+      "discovery_route": "recent_momentum",
+      "change_7d": 18.3458,
+      "volume": 150719303.0,
+      "dollar_volume": 150719303.0,
+      "market_cap": 833361807,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "ROTATION",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No second distinct historical resistance target in the lookback."
+      ],
+      "entry": 0.2221,
+      "support": 0.2196,
+      "momentum_pct": -1.036502929247407,
+      "reference_price": 0.22187255376312487,
+      "extension_pct": -1.0242608761564576,
+      "resistance_zones": [
+        {
+          "lower": 0.2252,
+          "upper": 0.2252,
+          "touches": 1,
+          "confirmed_at": "2026-12-17 16:05:00+00:00",
+          "pivot_times": [
+            "2026-12-17 15:55:00+00:00"
+          ]
+        }
+      ],
+      "resistance_1": 0.2252,
+      "chart_analysis": {
+        "setups": [
+          {
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "entry": 0.218781,
+            "support": 0.2196,
+            "resistance_1": 0.21745,
+            "resistance_2": 0.2159,
+            "stop_reference": 0.2196,
+            "target_1": 0.21745,
+            "target_2": 0.2159,
+            "momentum_pct": -1.036502929247407,
+            "extension_pct": 1.0242608761564527,
+            "observed_at": "2026-12-18T22:35:00+00:00",
+            "stage": "DEVELOPING",
+            "evidence": {
+              "range_high": 0.2221,
+              "range_low": 0.219
+            },
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "target_basis": {
+              "origin": 0.219,
+              "measured_height": 0.0030999999999999917,
+              "uncapped_targets": [
+                0.21745,
+                0.2159
+              ],
+              "support_levels": [
+                0.2174,
+                0.2149,
+                0.2133,
+                0.2121,
+                0.2115,
+                0.2108,
+                0.21,
+                0.2095
+              ]
+            }
+          }
+        ],
+        "issues": [],
+        "interval": "5m",
+        "recent_volume_ratio": 0.0038294754747940835,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": -0.22716946842344932,
+          "trend": "FALLING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "WLDEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "catalyst": {
+        "type": "unverified",
+        "summary": "No fresh, entity-matched event found.",
+        "eligible_for_points": false,
+        "headlines": [],
+        "freshness": "STALE/UNVERIFIED",
+        "retrieval_status": "OK",
+        "headlines_checked": 8
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "BEARISH WATCH",
+        "reasons": [
+          "Bearish chart detected; no approved executable short plan.",
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "plan": null,
+        "route": "CHART_LED",
+        "direction": "SHORT",
+        "pattern": "EARLY_RANGE_BREAKDOWN",
+        "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+        "pattern_evidence": {
+          "direction": "SHORT",
+          "pattern": "EARLY_RANGE_BREAKDOWN",
+          "entry": 0.218781,
+          "support": 0.2196,
+          "resistance_1": 0.21745,
+          "resistance_2": 0.2159,
+          "stop_reference": 0.2196,
+          "target_1": 0.21745,
+          "target_2": 0.2159,
+          "momentum_pct": -1.036502929247407,
+          "extension_pct": 1.0242608761564527,
+          "observed_at": "2026-12-18T22:35:00+00:00",
+          "stage": "DEVELOPING",
+          "evidence": {
+            "range_high": 0.2221,
+            "range_low": 0.219
+          },
+          "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+          "target_basis": {
+            "origin": 0.219,
+            "measured_height": 0.0030999999999999917,
+            "uncapped_targets": [
+              0.21745,
+              0.2159
+            ],
+            "support_levels": [
+              0.2174,
+              0.2149,
+              0.2133,
+              0.2121,
+              0.2115,
+              0.2108,
+              0.21,
+              0.2095
+            ]
+          }
+        },
+        "research_only": true,
+        "blockers": [
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "No qualifying fresh catalyst found; this does not mean the asset identity is missing.",
+              "No second distinct historical resistance target in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          },
+          {
+            "status": "BEARISH WATCH",
+            "reasons": [
+              "Bearish chart detected; no approved executable short plan.",
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ],
+            "plan": null,
+            "route": "CHART_LED",
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "pattern_evidence": {
+              "direction": "SHORT",
+              "pattern": "EARLY_RANGE_BREAKDOWN",
+              "entry": 0.218781,
+              "support": 0.2196,
+              "resistance_1": 0.21745,
+              "resistance_2": 0.2159,
+              "stop_reference": 0.2196,
+              "target_1": 0.21745,
+              "target_2": 0.2159,
+              "momentum_pct": -1.036502929247407,
+              "extension_pct": 1.0242608761564527,
+              "observed_at": "2026-12-18T22:35:00+00:00",
+              "stage": "DEVELOPING",
+              "evidence": {
+                "range_high": 0.2221,
+                "range_low": 0.219
+              },
+              "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+              "target_basis": {
+                "origin": 0.219,
+                "measured_height": 0.0030999999999999917,
+                "uncapped_targets": [
+                  0.21745,
+                  0.2159
+                ],
+                "support_levels": [
+                  0.2174,
+                  0.2149,
+                  0.2133,
+                  0.2121,
+                  0.2115,
+                  0.2108,
+                  0.21,
+                  0.2095
+                ]
+              }
+            },
+            "research_only": true,
+            "blockers": [
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "comparison_signals": [
     {
       "ticker": "MITT",
       "name": "TPG Mortgage Investment Trust",
@@ -5893,264 +6328,6 @@
       }
     },
     {
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "coin_id": "ethereum",
-      "asset_type": "crypto",
-      "price": 1407.08,
-      "currency": "EUR",
-      "eur_per_unit": 1,
-      "change_24h": 1.2892,
-      "change_1h": -0.2081,
-      "acceleration": -0.2618166666666667,
-      "discovery_route": "catalyst_first",
-      "change_7d": 3.6728,
-      "volume": 10338042233.0,
-      "dollar_volume": 10338042233.0,
-      "market_cap": 172162246956,
-      "session": "24/7",
-      "observed_at": "2026-12-18T21:50:00+00:00",
-      "source": "Kraken EUR candles",
-      "history_status": "OK",
-      "catalyst": {
-        "title": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Ym5JQUpmQUwtZFk2OUFqQnpEUlJCOWtEWklWWmRCd3V2QmNKVE02dFFtd3hwNTU2bVNZaERaMlY5RUw5TlZocnlKSGRwUDkwaUE1Rm5WZWlwUnR6N2VTNzJpNTRrV2ZVVFBPejdOclNUcU9RcXc?oc=5",
-        "source": "BigGo Finance",
-        "published_at": "2026-12-18T12:35:00+00:00",
-        "id": "b9db7f9c803dc291df32",
-        "type": "crypto_event",
-        "age_hours": 9.27,
-        "confidence": "headline_evidence",
-        "adverse": false,
-        "event_at": null,
-        "event_date_source": null,
-        "event_date_precision": null,
-        "event_time_status": "UNVERIFIED",
-        "freshness": "EVENT DATE UNVERIFIED",
-        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
-        "summary": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
-        "eligible_for_points": false,
-        "headlines": [
-          {
-            "title": "SCR Token Returns to Ethereum Mainnet: Scroll Announces 1:1 One-Way Migration, Total Supply of 1 Billion Unchanged - BigGo Finance",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Ym5JQUpmQUwtZFk2OUFqQnpEUlJCOWtEWklWWmRCd3V2QmNKVE02dFFtd3hwNTU2bVNZaERaMlY5RUw5TlZocnlKSGRwUDkwaUE1Rm5WZWlwUnR6N2VTNzJpNTRrV2ZVVFBPejdOclNUcU9RcXc?oc=5",
-            "source": "BigGo Finance",
-            "published_at": "2026-12-18T12:35:00+00:00",
-            "id": "b9db7f9c803dc291df32",
-            "type": "crypto_event",
-            "age_hours": 9.27,
-            "confidence": "headline_evidence",
-            "adverse": false,
-            "event_at": null,
-            "event_date_source": null,
-            "event_date_precision": null,
-            "event_time_status": "UNVERIFIED",
-            "freshness": "EVENT DATE UNVERIFIED",
-            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
-          }
-        ],
-        "verification": "Headline and asset identity matched; read source before trading.",
-        "retrieval_status": "OK",
-        "discovery_route": "broad_event_news"
-      },
-      "broker_availability": {
-        "broker": "Robinhood Europe crypto",
-        "status": "LISTED_PUBLIC",
-        "checked_at": "2026-12-18T21:51:23.984885+00:00",
-        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "account_verified": false,
-        "capabilities": {
-          "long": true,
-          "short": false,
-          "product": "SPOT"
-        },
-        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
-        "reason": "Asset identity matched the official broker instrument catalogue."
-      },
-      "selection_lane": "PRIORITY",
-      "history_samples": 720,
-      "structure_status": "INCOMPLETE",
-      "structure_issues": [
-        "No second distinct historical resistance target in the lookback."
-      ],
-      "entry": 1411.12,
-      "support": 1398.94,
-      "momentum_pct": 0.08606770185011214,
-      "reference_price": 1407.8033618976158,
-      "extension_pct": -0.05138231071141197,
-      "resistance_zones": [
-        {
-          "lower": 1413.0,
-          "upper": 1413.0,
-          "touches": 1,
-          "confirmed_at": "2026-12-18 16:50:00+00:00",
-          "pivot_times": [
-            "2026-12-18 16:40:00+00:00"
-          ]
-        }
-      ],
-      "resistance_1": 1413.0,
-      "chart_analysis": {
-        "setups": [
-          {
-            "pattern": "EARLY_RANGE_BREAKOUT",
-            "entry": 1412.5311199999996,
-            "support": 1405.03,
-            "resistance_1": 1419.0749999999998,
-            "resistance_2": 1427.0299999999997,
-            "momentum_pct": 0.08606770185011214,
-            "extension_pct": -0.05138231071141197,
-            "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
-            "target_basis": {
-              "origin": 1411.12,
-              "measured_height": 15.909999999999854,
-              "fractions": [
-                0.5,
-                1.0
-              ],
-              "uncapped_targets": [
-                1419.0749999999998,
-                1427.0299999999997
-              ],
-              "overhead_levels": [],
-              "resistance_zones": [],
-              "resistance_mode": "swing_zones"
-            },
-            "observed_at": "2026-12-18T21:50:00+00:00",
-            "evidence": {
-              "range_high": 1411.12,
-              "range_low": 1395.21,
-              "confirmation": "Completed close above range required"
-            },
-            "stage": "DEVELOPING"
-          }
-        ],
-        "issues": [],
-        "interval": "5m",
-        "recent_volume_ratio": 3.3143025552457006,
-        "observed_at": "2026-12-18T21:50:00+00:00",
-        "higher_timeframe": {
-          "interval": "15m",
-          "observed_at": "2026-12-18T21:45:00+00:00",
-          "momentum_pct": 0.4595588235294157,
-          "trend": "RISING"
-        }
-      },
-      "structure_observed_at": "2026-12-18T21:50:00+00:00",
-      "structure_source": "Kraken completed 5-minute EUR OHLCV",
-      "candle_evidence": {
-        "provider": "Kraken",
-        "pair": "XETHZEUR",
-        "currency": "EUR",
-        "interval_minutes": 5,
-        "failed_attempts": [],
-        "fallback_used": false
-      },
-      "short_broker_availability": {
-        "broker": "Robinhood Europe crypto",
-        "status": "UNSUPPORTED",
-        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-18T21:51:23.984885+00:00",
-        "account_verified": false,
-        "capabilities": {
-          "product": "SPOT",
-          "short": false
-        },
-        "reason": "Configured Robinhood Europe spot account does not establish short capability."
-      },
-      "score": {
-        "score": 3,
-        "label": "Research rank only",
-        "reasons": [
-          "positive recent momentum",
-          "notional liquidity"
-        ]
-      },
-      "qualification": {
-        "status": "CATALYST WATCH",
-        "reasons": [
-          "News lead for research; event timing and entry require verification.",
-          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-          "Recent article publication does not establish when the underlying event occurred.",
-          "No second distinct historical resistance target in the lookback."
-        ],
-        "plan": null,
-        "missing_fields": [
-          "resistance_2"
-        ],
-        "route": "CATALYST_LED",
-        "assessments": [
-          {
-            "status": "REJECTED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "Recent article publication does not establish when the underlying event occurred.",
-              "No second distinct historical resistance target in the lookback."
-            ],
-            "plan": null,
-            "missing_fields": [
-              "resistance_2"
-            ],
-            "route": "CATALYST_LED"
-          },
-          {
-            "status": "REJECTED",
-            "reasons": [
-              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
-              "TP1 reward/risk is below 1.5R.",
-              "TP2 reward/risk is below 2R."
-            ],
-            "plan": null,
-            "metrics": {
-              "stop_width_pct": 0.6305,
-              "rr1": 0.7348,
-              "rr2": 1.628,
-              "minimum_rr1": 1.5,
-              "minimum_rr2": 2.0
-            },
-            "route": "CHART_LED",
-            "direction": "LONG",
-            "pattern": "EARLY_RANGE_BREAKOUT",
-            "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
-            "pattern_evidence": {
-              "pattern": "EARLY_RANGE_BREAKOUT",
-              "entry": 1412.5311199999996,
-              "support": 1405.03,
-              "resistance_1": 1419.0749999999998,
-              "resistance_2": 1427.0299999999997,
-              "momentum_pct": 0.08606770185011214,
-              "extension_pct": -0.05138231071141197,
-              "target_method": "Measured range projections capped at confirmed swing zones; projected targets are not confirmed resistance",
-              "target_basis": {
-                "origin": 1411.12,
-                "measured_height": 15.909999999999854,
-                "fractions": [
-                  0.5,
-                  1.0
-                ],
-                "uncapped_targets": [
-                  1419.0749999999998,
-                  1427.0299999999997
-                ],
-                "overhead_levels": [],
-                "resistance_zones": [],
-                "resistance_mode": "swing_zones"
-              },
-              "observed_at": "2026-12-18T21:50:00+00:00",
-              "evidence": {
-                "range_high": 1411.12,
-                "range_low": 1395.21,
-                "confirmation": "Completed close above range required"
-              },
-              "stage": "DEVELOPING"
-            }
-          }
-        ],
-        "trade_assessment_status": "REJECTED",
-        "research_only": true
-      }
-    },
-    {
       "symbol": "MON",
       "name": "Monad",
       "coin_id": "monad",
@@ -6314,6 +6491,432 @@
         ],
         "trade_assessment_status": "REJECTED",
         "research_only": true
+      }
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "coin_id": "ethereum",
+      "asset_type": "crypto",
+      "price": 1419.56,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 3.08592,
+      "change_1h": 2.0982,
+      "acceleration": 1.96962,
+      "discovery_route": "catalyst_first",
+      "change_7d": 6.3025,
+      "volume": 10923331280.0,
+      "dollar_volume": 10923331280.0,
+      "market_cap": 173042862814,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "catalyst": {
+        "title": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa2N3SWFvemR2OHNqUFpHeFpUU3AwUmpWYW1ubnA1eDdWc0lkTFpjdEIzbkNzZGVydFhhaXhZRUJUQVdYcWVwMlBCQll5bzVBR29pdGJjN0NkWHhSV0pDcmhpd1FGTXVUVFEwNE1jYjl3Zw?oc=5",
+        "source": "Crypto Briefing",
+        "published_at": "2026-12-18T11:32:03+00:00",
+        "id": "4edb2c3f37166c9b1cd1",
+        "type": "crypto_event",
+        "age_hours": 11.05,
+        "confidence": "headline_evidence",
+        "adverse": false,
+        "event_at": null,
+        "event_date_source": null,
+        "event_date_precision": null,
+        "event_time_status": "UNVERIFIED",
+        "freshness": "EVENT DATE UNVERIFIED",
+        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
+        "summary": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
+        "eligible_for_points": false,
+        "headlines": [
+          {
+            "title": "Scroll migrates SCR token to Ethereum mainnet at 1:1 ratio - Crypto Briefing",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMa2N3SWFvemR2OHNqUFpHeFpUU3AwUmpWYW1ubnA1eDdWc0lkTFpjdEIzbkNzZGVydFhhaXhZRUJUQVdYcWVwMlBCQll5bzVBR29pdGJjN0NkWHhSV0pDcmhpd1FGTXVUVFEwNE1jYjl3Zw?oc=5",
+            "source": "Crypto Briefing",
+            "published_at": "2026-12-18T11:32:03+00:00",
+            "id": "4edb2c3f37166c9b1cd1",
+            "type": "crypto_event",
+            "age_hours": 11.05,
+            "confidence": "headline_evidence",
+            "adverse": false,
+            "event_at": null,
+            "event_date_source": null,
+            "event_date_precision": null,
+            "event_time_status": "UNVERIFIED",
+            "freshness": "EVENT DATE UNVERIFIED",
+            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
+          }
+        ],
+        "verification": "Headline and asset identity matched; read source before trading.",
+        "retrieval_status": "OK",
+        "discovery_route": "broad_event_news"
+      },
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "PRIORITY",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No historical resistance above the trigger/current history price in the lookback."
+      ],
+      "entry": 1441.56,
+      "support": 1414.77,
+      "momentum_pct": -0.3285963039937112,
+      "reference_price": 1429.7249824706805,
+      "extension_pct": -0.7109746696259522,
+      "resistance_zones": [],
+      "chart_analysis": {
+        "setups": [],
+        "issues": [
+          "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
+        ],
+        "interval": "5m",
+        "recent_volume_ratio": 0.6354591912840121,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 0.7312212316574085,
+          "trend": "RISING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "XETHZEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "CATALYST WATCH",
+        "reasons": [
+          "News lead for research; event timing and entry require verification.",
+          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+          "Recent article publication does not establish when the underlying event occurred.",
+          "No historical resistance above the trigger/current history price in the lookback."
+        ],
+        "plan": null,
+        "missing_fields": [
+          "resistance_1",
+          "resistance_2"
+        ],
+        "route": "CATALYST_LED",
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "Recent article publication does not establish when the underlying event occurred.",
+              "No historical resistance above the trigger/current history price in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_1",
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          }
+        ],
+        "trade_assessment_status": "REJECTED",
+        "research_only": true
+      }
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "coin_id": "ethena",
+      "asset_type": "crypto",
+      "price": 0.11094,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 0.79355,
+      "change_1h": 3.6524,
+      "acceleration": 3.619335416666667,
+      "discovery_route": "recent_momentum",
+      "change_7d": 28.4111,
+      "volume": 245327391.0,
+      "dollar_volume": 245327391.0,
+      "market_cap": 1503802736,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "PRIORITY",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No historical resistance above the trigger/current history price in the lookback."
+      ],
+      "entry": 0.11607,
+      "support": 0.11065,
+      "momentum_pct": -1.7099317799238123,
+      "reference_price": 0.11312205870610234,
+      "extension_pct": -1.9289418271386527,
+      "resistance_zones": [],
+      "chart_analysis": {
+        "setups": [
+          {
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "entry": 0.11053935,
+            "support": 0.11306,
+            "resistance_1": 0.11003,
+            "resistance_2": 0.10967,
+            "stop_reference": 0.11306,
+            "target_1": 0.11003,
+            "target_2": 0.10967,
+            "momentum_pct": -1.7099317799238123,
+            "extension_pct": 1.9289418271386476,
+            "observed_at": "2026-12-18T22:35:00+00:00",
+            "stage": "DEVELOPING",
+            "evidence": {
+              "range_high": 0.11607,
+              "range_low": 0.11065
+            },
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "target_basis": {
+              "origin": 0.11065,
+              "measured_height": 0.005420000000000008,
+              "uncapped_targets": [
+                0.10794,
+                0.10522999999999999
+              ],
+              "support_levels": [
+                0.11003,
+                0.10978,
+                0.10967,
+                0.1094,
+                0.10903,
+                0.10877,
+                0.10858,
+                0.1085
+              ]
+            }
+          }
+        ],
+        "issues": [],
+        "interval": "5m",
+        "recent_volume_ratio": 2.107469600355542,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": -1.31989654864888,
+          "trend": "FALLING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "ENAEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "catalyst": {
+        "type": "unverified",
+        "summary": "No fresh, entity-matched event found.",
+        "eligible_for_points": false,
+        "headlines": [],
+        "freshness": "STALE/UNVERIFIED",
+        "retrieval_status": "OK",
+        "headlines_checked": 9
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "BEARISH WATCH",
+        "reasons": [
+          "Bearish chart detected; no approved executable short plan.",
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "plan": null,
+        "route": "CHART_LED",
+        "direction": "SHORT",
+        "pattern": "EARLY_RANGE_BREAKDOWN",
+        "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+        "pattern_evidence": {
+          "direction": "SHORT",
+          "pattern": "EARLY_RANGE_BREAKDOWN",
+          "entry": 0.11053935,
+          "support": 0.11306,
+          "resistance_1": 0.11003,
+          "resistance_2": 0.10967,
+          "stop_reference": 0.11306,
+          "target_1": 0.11003,
+          "target_2": 0.10967,
+          "momentum_pct": -1.7099317799238123,
+          "extension_pct": 1.9289418271386476,
+          "observed_at": "2026-12-18T22:35:00+00:00",
+          "stage": "DEVELOPING",
+          "evidence": {
+            "range_high": 0.11607,
+            "range_low": 0.11065
+          },
+          "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+          "target_basis": {
+            "origin": 0.11065,
+            "measured_height": 0.005420000000000008,
+            "uncapped_targets": [
+              0.10794,
+              0.10522999999999999
+            ],
+            "support_levels": [
+              0.11003,
+              0.10978,
+              0.10967,
+              0.1094,
+              0.10903,
+              0.10877,
+              0.10858,
+              0.1085
+            ]
+          }
+        },
+        "research_only": true,
+        "blockers": [
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "No qualifying fresh catalyst found; this does not mean the asset identity is missing.",
+              "No historical resistance above the trigger/current history price in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_1",
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          },
+          {
+            "status": "BEARISH WATCH",
+            "reasons": [
+              "Bearish chart detected; no approved executable short plan.",
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ],
+            "plan": null,
+            "route": "CHART_LED",
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "pattern_evidence": {
+              "direction": "SHORT",
+              "pattern": "EARLY_RANGE_BREAKDOWN",
+              "entry": 0.11053935,
+              "support": 0.11306,
+              "resistance_1": 0.11003,
+              "resistance_2": 0.10967,
+              "stop_reference": 0.11306,
+              "target_1": 0.11003,
+              "target_2": 0.10967,
+              "momentum_pct": -1.7099317799238123,
+              "extension_pct": 1.9289418271386476,
+              "observed_at": "2026-12-18T22:35:00+00:00",
+              "stage": "DEVELOPING",
+              "evidence": {
+                "range_high": 0.11607,
+                "range_low": 0.11065
+              },
+              "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+              "target_basis": {
+                "origin": 0.11065,
+                "measured_height": 0.005420000000000008,
+                "uncapped_targets": [
+                  0.10794,
+                  0.10522999999999999
+                ],
+                "support_levels": [
+                  0.11003,
+                  0.10978,
+                  0.10967,
+                  0.1094,
+                  0.10903,
+                  0.10877,
+                  0.10858,
+                  0.1085
+                ]
+              }
+            },
+            "research_only": true,
+            "blockers": [
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ]
+          }
+        ]
       }
     },
     {
@@ -6565,12 +7168,472 @@
         "trade_assessment_status": "REJECTED",
         "research_only": true
       }
+    },
+    {
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "coin_id": "algorand",
+      "asset_type": "crypto",
+      "price": 0.09908,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 2.43269,
+      "change_1h": 0.3619,
+      "acceleration": 0.26053791666666665,
+      "discovery_route": "recent_momentum",
+      "change_7d": 5.2367,
+      "volume": 63397678.0,
+      "dollar_volume": 63397678.0,
+      "market_cap": 898565010,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "ROTATION",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No second distinct historical resistance target in the lookback."
+      ],
+      "entry": 0.10001,
+      "support": 0.09861,
+      "momentum_pct": -0.6019261637239204,
+      "reference_price": 0.09946856421190474,
+      "extension_pct": -0.3906402138035836,
+      "resistance_zones": [
+        {
+          "lower": 0.10056,
+          "upper": 0.10056,
+          "touches": 1,
+          "confirmed_at": "2026-12-18 19:50:00+00:00",
+          "pivot_times": [
+            "2026-12-18 19:40:00+00:00"
+          ]
+        },
+        {
+          "lower": 0.10077,
+          "upper": 0.10086,
+          "touches": 2,
+          "confirmed_at": "2026-12-18 20:10:00+00:00",
+          "pivot_times": [
+            "2026-12-18 20:00:00+00:00",
+            "2026-12-18 19:20:00+00:00"
+          ]
+        }
+      ],
+      "resistance_1": 0.10056,
+      "chart_analysis": {
+        "setups": [],
+        "issues": [
+          "No confirmed range retest, opening-range retest or trend pullback/reclaim pattern."
+        ],
+        "interval": "5m",
+        "recent_volume_ratio": 1.4697995518357636,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": 1.7732677326773416,
+          "trend": "RISING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "ALGOEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "catalyst": {
+        "title": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMW9mbU1HQmJ5dGpPb1lIT1ZPN2s3RXMzVVUxUk42dWJnNXRhUVgzQTNNSUxaVU1JT1dmR0t0Vi1hTWZZWk5kdXNBcDFNOUVwUjRCcWVpQl9xOGtkMUFZT1JHRHFwYnh6ckJqYmZPbU44Z3FEUE9VMmRFd3dXZFQ4YzZIRTlOMGQxaXc?oc=5",
+        "source": "Pluang",
+        "published_at": "2026-12-18T08:42:52+00:00",
+        "id": "db2c1db82be704061f9b",
+        "type": "crypto_event",
+        "age_hours": 13.89,
+        "confidence": "headline_evidence",
+        "adverse": false,
+        "event_at": null,
+        "event_date_source": null,
+        "event_date_precision": null,
+        "event_time_status": "UNVERIFIED",
+        "freshness": "EVENT DATE UNVERIFIED",
+        "timing_reason": "Recent article publication does not establish when the underlying event occurred.",
+        "summary": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
+        "eligible_for_points": false,
+        "headlines": [
+          {
+            "title": "Algorand rose 6.4% as it passed 6 million post-quantum mainnet transactions and launched Solidity support in alpha. - Pluang",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMW9mbU1HQmJ5dGpPb1lIT1ZPN2s3RXMzVVUxUk42dWJnNXRhUVgzQTNNSUxaVU1JT1dmR0t0Vi1hTWZZWk5kdXNBcDFNOUVwUjRCcWVpQl9xOGtkMUFZT1JHRHFwYnh6ckJqYmZPbU44Z3FEUE9VMmRFd3dXZFQ4YzZIRTlOMGQxaXc?oc=5",
+            "source": "Pluang",
+            "published_at": "2026-12-18T08:42:52+00:00",
+            "id": "db2c1db82be704061f9b",
+            "type": "crypto_event",
+            "age_hours": 13.89,
+            "confidence": "headline_evidence",
+            "adverse": false,
+            "event_at": null,
+            "event_date_source": null,
+            "event_date_precision": null,
+            "event_time_status": "UNVERIFIED",
+            "freshness": "EVENT DATE UNVERIFIED",
+            "timing_reason": "Recent article publication does not establish when the underlying event occurred."
+          }
+        ],
+        "verification": "Headline and asset identity matched; read source before trading.",
+        "retrieval_status": "OK",
+        "headlines_checked": 9
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "CATALYST WATCH",
+        "reasons": [
+          "News lead for research; event timing and entry require verification.",
+          "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+          "Recent article publication does not establish when the underlying event occurred.",
+          "No second distinct historical resistance target in the lookback."
+        ],
+        "plan": null,
+        "missing_fields": [
+          "resistance_2"
+        ],
+        "route": "CATALYST_LED",
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "Recent article publication does not establish when the underlying event occurred.",
+              "No second distinct historical resistance target in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          }
+        ],
+        "trade_assessment_status": "REJECTED",
+        "research_only": true
+      }
+    },
+    {
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "coin_id": "worldcoin-wld",
+      "asset_type": "crypto",
+      "price": 0.2196,
+      "currency": "EUR",
+      "eur_per_unit": 1,
+      "change_24h": 4.36309,
+      "change_1h": 1.1975,
+      "acceleration": 1.0157045833333334,
+      "discovery_route": "recent_momentum",
+      "change_7d": 18.3458,
+      "volume": 150719303.0,
+      "dollar_volume": 150719303.0,
+      "market_cap": 833361807,
+      "session": "24/7",
+      "observed_at": "2026-12-18T22:35:00+00:00",
+      "source": "Kraken EUR candles",
+      "history_status": "OK",
+      "broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "LISTED_PUBLIC",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "account_verified": false,
+        "capabilities": {
+          "long": true,
+          "short": false,
+          "product": "SPOT"
+        },
+        "note": "Public listing only; verify Irish account access, buy restrictions and live spread before entry.",
+        "reason": "Asset identity matched the official broker instrument catalogue."
+      },
+      "selection_lane": "ROTATION",
+      "history_samples": 720,
+      "structure_status": "INCOMPLETE",
+      "structure_issues": [
+        "No second distinct historical resistance target in the lookback."
+      ],
+      "entry": 0.2221,
+      "support": 0.2196,
+      "momentum_pct": -1.036502929247407,
+      "reference_price": 0.22187255376312487,
+      "extension_pct": -1.0242608761564576,
+      "resistance_zones": [
+        {
+          "lower": 0.2252,
+          "upper": 0.2252,
+          "touches": 1,
+          "confirmed_at": "2026-12-17 16:05:00+00:00",
+          "pivot_times": [
+            "2026-12-17 15:55:00+00:00"
+          ]
+        }
+      ],
+      "resistance_1": 0.2252,
+      "chart_analysis": {
+        "setups": [
+          {
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "entry": 0.218781,
+            "support": 0.2196,
+            "resistance_1": 0.21745,
+            "resistance_2": 0.2159,
+            "stop_reference": 0.2196,
+            "target_1": 0.21745,
+            "target_2": 0.2159,
+            "momentum_pct": -1.036502929247407,
+            "extension_pct": 1.0242608761564527,
+            "observed_at": "2026-12-18T22:35:00+00:00",
+            "stage": "DEVELOPING",
+            "evidence": {
+              "range_high": 0.2221,
+              "range_low": 0.219
+            },
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "target_basis": {
+              "origin": 0.219,
+              "measured_height": 0.0030999999999999917,
+              "uncapped_targets": [
+                0.21745,
+                0.2159
+              ],
+              "support_levels": [
+                0.2174,
+                0.2149,
+                0.2133,
+                0.2121,
+                0.2115,
+                0.2108,
+                0.21,
+                0.2095
+              ]
+            }
+          }
+        ],
+        "issues": [],
+        "interval": "5m",
+        "recent_volume_ratio": 0.0038294754747940835,
+        "observed_at": "2026-12-18T22:35:00+00:00",
+        "higher_timeframe": {
+          "interval": "15m",
+          "observed_at": "2026-12-18T22:30:00+00:00",
+          "momentum_pct": -0.22716946842344932,
+          "trend": "FALLING"
+        }
+      },
+      "structure_observed_at": "2026-12-18T22:35:00+00:00",
+      "structure_source": "Kraken completed 5-minute EUR OHLCV",
+      "candle_evidence": {
+        "provider": "Kraken",
+        "pair": "WLDEUR",
+        "currency": "EUR",
+        "interval_minutes": 5,
+        "failed_attempts": [],
+        "fallback_used": false
+      },
+      "short_broker_availability": {
+        "broker": "Robinhood Europe crypto",
+        "status": "UNSUPPORTED",
+        "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
+        "account_verified": false,
+        "capabilities": {
+          "product": "SPOT",
+          "short": false
+        },
+        "reason": "Configured Robinhood Europe spot account does not establish short capability."
+      },
+      "catalyst": {
+        "type": "unverified",
+        "summary": "No fresh, entity-matched event found.",
+        "eligible_for_points": false,
+        "headlines": [],
+        "freshness": "STALE/UNVERIFIED",
+        "retrieval_status": "OK",
+        "headlines_checked": 8
+      },
+      "score": {
+        "score": 1,
+        "label": "Research rank only",
+        "reasons": [
+          "notional liquidity"
+        ]
+      },
+      "qualification": {
+        "status": "BEARISH WATCH",
+        "reasons": [
+          "Bearish chart detected; no approved executable short plan.",
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "plan": null,
+        "route": "CHART_LED",
+        "direction": "SHORT",
+        "pattern": "EARLY_RANGE_BREAKDOWN",
+        "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+        "pattern_evidence": {
+          "direction": "SHORT",
+          "pattern": "EARLY_RANGE_BREAKDOWN",
+          "entry": 0.218781,
+          "support": 0.2196,
+          "resistance_1": 0.21745,
+          "resistance_2": 0.2159,
+          "stop_reference": 0.2196,
+          "target_1": 0.21745,
+          "target_2": 0.2159,
+          "momentum_pct": -1.036502929247407,
+          "extension_pct": 1.0242608761564527,
+          "observed_at": "2026-12-18T22:35:00+00:00",
+          "stage": "DEVELOPING",
+          "evidence": {
+            "range_high": 0.2221,
+            "range_low": 0.219
+          },
+          "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+          "target_basis": {
+            "origin": 0.219,
+            "measured_height": 0.0030999999999999917,
+            "uncapped_targets": [
+              0.21745,
+              0.2159
+            ],
+            "support_levels": [
+              0.2174,
+              0.2149,
+              0.2133,
+              0.2121,
+              0.2115,
+              0.2108,
+              0.21,
+              0.2095
+            ]
+          }
+        },
+        "research_only": true,
+        "blockers": [
+          "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+        ],
+        "assessments": [
+          {
+            "status": "REJECTED",
+            "reasons": [
+              "Fewer than 30 minutes remain before the 22:00 Dublin intraday cutoff.",
+              "No qualifying fresh catalyst found; this does not mean the asset identity is missing.",
+              "No second distinct historical resistance target in the lookback."
+            ],
+            "plan": null,
+            "missing_fields": [
+              "resistance_2"
+            ],
+            "route": "CATALYST_LED"
+          },
+          {
+            "status": "BEARISH WATCH",
+            "reasons": [
+              "Bearish chart detected; no approved executable short plan.",
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ],
+            "plan": null,
+            "route": "CHART_LED",
+            "direction": "SHORT",
+            "pattern": "EARLY_RANGE_BREAKDOWN",
+            "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+            "pattern_evidence": {
+              "direction": "SHORT",
+              "pattern": "EARLY_RANGE_BREAKDOWN",
+              "entry": 0.218781,
+              "support": 0.2196,
+              "resistance_1": 0.21745,
+              "resistance_2": 0.2159,
+              "stop_reference": 0.2196,
+              "target_1": 0.21745,
+              "target_2": 0.2159,
+              "momentum_pct": -1.036502929247407,
+              "extension_pct": 1.0242608761564527,
+              "observed_at": "2026-12-18T22:35:00+00:00",
+              "stage": "DEVELOPING",
+              "evidence": {
+                "range_high": 0.2221,
+                "range_low": 0.219
+              },
+              "target_method": "Measured downside projections capped at confirmed swing-low support; projections are not confirmed support",
+              "target_basis": {
+                "origin": 0.219,
+                "measured_height": 0.0030999999999999917,
+                "uncapped_targets": [
+                  0.21745,
+                  0.2159
+                ],
+                "support_levels": [
+                  0.2174,
+                  0.2149,
+                  0.2133,
+                  0.2121,
+                  0.2115,
+                  0.2108,
+                  0.21,
+                  0.2095
+                ]
+              }
+            },
+            "research_only": true,
+            "blockers": [
+              "Fresh instrument-specific CFD short eligibility is unverified; bearish research only."
+            ]
+          }
+        ]
+      }
     }
   ],
   "unavailable_signals": [
-    "stock:NXL"
+    "stock:DRI"
   ],
-  "changed_signals": [],
+  "changed_signals": [
+    "crypto:ethereum",
+    "crypto:ethena",
+    "crypto:algorand",
+    "crypto:worldcoin-wld"
+  ],
   "invalidated_signals": [],
   "health": {
     "stocks": {
@@ -6580,8 +7643,8 @@
       "listed_assets": 5903,
       "directory_errors": [],
       "snapshots": {
-        "provider_total": 7364,
-        "snapshot_records": 7364,
+        "provider_total": 7367,
+        "snapshot_records": 7367,
         "pagination_complete": true,
         "errors": [
           "Nasdaq screener failed: ReadTimeout"
@@ -6590,16 +7653,20 @@
       },
       "catalyst_discovery": {
         "queries": 5,
-        "headlines_received": 190,
-        "matched_events": 23,
-        "matched_assets": 20,
+        "headlines_received": 170,
+        "matched_events": 22,
+        "matched_assets": 19,
         "failed_queries": 0,
         "errors": [],
         "primary_sources": {
           "feeds_requested": 3,
-          "feeds_received": 2,
-          "headlines_received": 40,
+          "feeds_received": 1,
+          "headlines_received": 20,
           "failures": [
+            {
+              "source": "GlobeNewswire issuer releases",
+              "error": "HTTPError"
+            },
             {
               "source": "SEC EDGAR 8-K filings",
               "error": "HTTPError"
@@ -6619,18 +7686,10 @@
           "snapshot_at": 1797627757.0
         },
         {
-          "symbol": "DRI",
-          "state": "DEFERRED",
-          "discovery_route": "catalyst_first",
-          "rank": 2,
-          "snapshot_price": 245.37,
-          "snapshot_at": 1797627603.0
-        },
-        {
           "symbol": "MITT",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 3,
+          "rank": 2,
           "snapshot_price": 3.89,
           "snapshot_at": 1797627751.0
         },
@@ -6638,7 +7697,7 @@
           "symbol": "PRU",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 4,
+          "rank": 3,
           "snapshot_price": 107.65,
           "snapshot_at": 1797627602.0
         },
@@ -6646,7 +7705,7 @@
           "symbol": "ICE",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 5,
+          "rank": 4,
           "snapshot_price": 176.31,
           "snapshot_at": 1797627603.0
         },
@@ -6654,7 +7713,7 @@
           "symbol": "NHP",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 6,
+          "rank": 5,
           "snapshot_price": 17.3,
           "snapshot_at": 1797627601.0
         },
@@ -6662,7 +7721,7 @@
           "symbol": "DMRA",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 7,
+          "rank": 6,
           "snapshot_price": 33.27,
           "snapshot_at": 1797627601.0
         },
@@ -6670,7 +7729,7 @@
           "symbol": "NHC",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 8,
+          "rank": 7,
           "snapshot_price": 183.18,
           "snapshot_at": 1797627600.0
         },
@@ -6678,7 +7737,7 @@
           "symbol": "BY",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 9,
+          "rank": 8,
           "snapshot_price": 33.37,
           "snapshot_at": 1797627602.0
         },
@@ -6686,7 +7745,7 @@
           "symbol": "HOWL",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 10,
+          "rank": 9,
           "snapshot_price": 1.0,
           "snapshot_at": 1797627601.0
         },
@@ -6694,7 +7753,7 @@
           "symbol": "CMPS",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 11,
+          "rank": 10,
           "snapshot_price": 11.2,
           "snapshot_at": 1797627601.0
         },
@@ -6702,7 +7761,7 @@
           "symbol": "DGXX",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 12,
+          "rank": 11,
           "snapshot_price": 2.3,
           "snapshot_at": 1797627601.0
         },
@@ -6710,7 +7769,7 @@
           "symbol": "VEL",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 13,
+          "rank": 12,
           "snapshot_price": 14.67,
           "snapshot_at": 1797627603.0
         },
@@ -6718,7 +7777,7 @@
           "symbol": "TOON",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 14,
+          "rank": 13,
           "snapshot_price": 0.4231,
           "snapshot_at": 1797627600.0
         },
@@ -6726,7 +7785,7 @@
           "symbol": "CLRO",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 15,
+          "rank": 14,
           "snapshot_price": 3.93,
           "snapshot_at": 1797627600.0
         },
@@ -6734,7 +7793,7 @@
           "symbol": "OPHC",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 16,
+          "rank": 15,
           "snapshot_price": 7.5,
           "snapshot_at": 1797627600.0
         },
@@ -6742,7 +7801,7 @@
           "symbol": "MKTX",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 17,
+          "rank": 16,
           "snapshot_price": 167.12,
           "snapshot_at": 1797541201.0
         },
@@ -6750,7 +7809,7 @@
           "symbol": "IESC",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 18,
+          "rank": 17,
           "snapshot_price": 184.0,
           "snapshot_at": 1797627602.0
         },
@@ -6758,7 +7817,7 @@
           "symbol": "SYNX",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 19,
+          "rank": 18,
           "snapshot_price": 0.7,
           "snapshot_at": 1797627576.0
         },
@@ -6766,26 +7825,26 @@
           "symbol": "FBLL",
           "state": "DEFERRED",
           "discovery_route": "catalyst_first",
-          "rank": 20,
+          "rank": 19,
           "snapshot_price": 9.93,
           "snapshot_at": 1797627600.0
         }
       ],
       "listed_snapshot_records": 5863,
       "rotation": {
-        "priority_slots_used": 20,
+        "priority_slots_used": 19,
         "rotation_slots_used": 0,
-        "rotation_pool": 20,
+        "rotation_pool": 19,
         "oldest_deferred_minutes": 0
       },
-      "discovered_candidates": 20,
+      "discovered_candidates": 19,
       "broker_excluded_candidates": 0,
-      "shortlisted_candidates": 20,
+      "shortlisted_candidates": 19,
       "shortlist_limit": 150,
       "deep_check_limit": 120,
       "catalyst_reserved_slots": 20,
-      "catalyst_selected": 20,
-      "selected_candidates": 20,
+      "catalyst_selected": 19,
+      "selected_candidates": 19,
       "deferred_candidates": 0,
       "outside_shortlist": 0,
       "selection_policy": "fresh catalyst in either direction, broker listing, volume/liquidity, absolute early move; extension penalty",
@@ -6793,7 +7852,7 @@
       "unquoted_listings": 40,
       "history_requested": 0,
       "history_received": 0,
-      "history_not_requested": 20,
+      "history_not_requested": 19,
       "chart_failures": 0,
       "budget_deferred": 0,
       "coverage_pct": 0.0
@@ -6802,12 +7861,12 @@
       "rotation": {
         "priority_slots_used": 20,
         "rotation_slots_used": 10,
-        "rotation_pool": 63,
-        "oldest_deferred_minutes": 42.8
+        "rotation_pool": 64,
+        "oldest_deferred_minutes": 43.7
       },
-      "discovered_candidates": 93,
+      "discovered_candidates": 94,
       "broker_or_identity_excluded": 30,
-      "deferred_candidates": 33,
+      "deferred_candidates": 34,
       "candle_providers": {
         "pairs": {
           "Kraken": 483,
@@ -6826,7 +7885,7 @@
       "catalyst_discovery": {
         "queries": 2,
         "headlines_received": 179,
-        "matched_events": 3,
+        "matched_events": 2,
         "matched_assets": 1,
         "failed_queries": 0,
         "errors": [],
@@ -6849,8 +7908,8 @@
     "errors": [],
     "cadence": {
       "target_minutes": 15,
-      "previous_scan_at": "2026-12-18T22:08:39.091122+00:00",
-      "actual_gap_minutes": 12.6,
+      "previous_scan_at": "2026-12-18T22:21:15.182459+00:00",
+      "actual_gap_minutes": 13.8,
       "status": "ON_CADENCE",
       "notice": "GitHub scheduling is best-effort; gaps are measured, not guaranteed."
     },
@@ -6859,26 +7918,26 @@
         "status": "OK",
         "records": 17346,
         "source": "https://live.trading212.com/api/v0/equity/metadata/instruments",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "evidence": "authenticated_metadata"
       },
       "crypto": {
         "status": "OK",
         "records": 97,
         "source": "https://robinhood.com/eu/en/support/articles/about-robinhood-crypto/",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00"
+        "checked_at": "2026-12-18T22:35:03.817760+00:00"
       },
       "cfd": {
         "status": "UNVERIFIED",
         "source": "https://www.trading212.com/trading-instruments/cfd",
-        "checked_at": "2026-12-18T22:21:15.182493+00:00",
+        "checked_at": "2026-12-18T22:35:03.817760+00:00",
         "error": "HTTPError",
         "api_credentials_configured": true,
         "http_status": 403
       }
     },
     "news": {
-      "checked": 50,
+      "checked": 49,
       "failed": 0
     },
     "rotation_state": {
