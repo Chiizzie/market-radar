@@ -48,7 +48,8 @@ jobs:
   scan:
     permissions:
       contents: write
-    if: ${{ always() && needs.window.outputs.open == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (needs.test.result == 'success' || needs.test.result == 'skipped') }}
+    # Retired. Ignore external dispatches and pushes, including queued triggers.
+    if: ${{ false }}
     needs: [test, window]
     runs-on: ubuntu-24.04
     timeout-minutes: 12
@@ -68,8 +69,6 @@ jobs:
         env:
           TRADING212_API_KEY: ${{ secrets.TRADING212_API_KEY }}
           TRADING212_API_SECRET: ${{ secrets.TRADING212_API_SECRET }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python run_radar.py
       - name: Publish material scan changes to rolling feed PR
         run: python publish_alert.py
